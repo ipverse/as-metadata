@@ -14,6 +14,7 @@ Perfect for offline lookups, network analysis, threat intelligence, or any proje
 
 ## Update notes
 
+- **2026-11-30**: Documented `stats.ipv4.totalAddresses`. `stats.ipv6.totalAddresses` is now `null`: the IPv6 address count does not fit a 64-bit integer and was capped at `9223372036854775807` for every AS. Compute it from the per-AS prefix list in [as-ip-blocks](https://github.com/ipverse/as-ip-blocks) (`as/<asn>/ipv6-aggregated.txt`) if needed.
 - **2026-03-04**: Added `metadata.lastModified` and `stats.prefixesLastModified` change-tracking timestamps; all timestamp fields now use date-only format (`yyyy-MM-dd`) to reduce file size
 - **2026-02-08**: Added `category` (e.g. `isp`, `hosting`, `government_admin`) and `networkRole` (e.g. `tier1_transit`, `stub`) fields to AS metadata
 - **2026-01-27**: Added `providerAsns` field with list of upstream transit provider ASNs
@@ -47,12 +48,14 @@ JSON (~55-60 MB) and CSV (~6 MB)
       "ipv4": {
         "prefixes": 12,
         "prefixesAggregated": 8,
-        "largestPrefix": 20
+        "largestPrefix": 20,
+        "totalAddresses": 6656
       },
       "ipv6": {
         "prefixes": 3,
         "prefixesAggregated": 2,
-        "largestPrefix": 32
+        "largestPrefix": 32,
+        "totalAddresses": null
       },
       "connectivity": {
         "providers": 2,
@@ -130,9 +133,11 @@ asn,handle,description,country-code
 | `stats.ipv4.prefixes` | Number of IPv4 prefixes announced |
 | `stats.ipv4.prefixesAggregated` | Number of IPv4 prefixes after aggregation |
 | `stats.ipv4.largestPrefix` | Largest IPv4 prefix announced (e.g. `/13` — smaller number = larger block) |
+| `stats.ipv4.totalAddresses` | Number of IPv4 addresses covered by the aggregated prefixes |
 | `stats.ipv6.prefixes` | Number of IPv6 prefixes announced |
 | `stats.ipv6.prefixesAggregated` | Number of IPv6 prefixes after aggregation |
 | `stats.ipv6.largestPrefix` | Largest IPv6 prefix announced (e.g. `/29` — smaller number = larger block) |
+| `stats.ipv6.totalAddresses` | Always `null`; the IPv6 address count does not fit a 64-bit integer (see update notes) |
 | `stats.connectivity.providers` | Number of transit provider ASNs |
 | `stats.connectivity.providerAsns` | List of transit provider ASNs (enables upstream quality analysis) |
 | `stats.connectivity.customers` | Number of transit customer ASNs |

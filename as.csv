@@ -81288,6 +81288,7 @@ asn,handle,description,country-code
 155143,IDNIC-HANASTA-ID,PT Hanasta Global Nusantara,ID
 155144,DPL-AS-AP,DATAGENNIE PRIVATE LIMITED,IN
 155145,JKNETWORKS-AS-AP,JK Networks (Private) Limited,PK
+155146,RRFONLINE-AS-AP,RRF ONLINE,BD
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -84372,7 +84373,7 @@ asn,handle,description,country-code
 199894,POWIATOLESNICKI,Powiat Olesnicki,PL
 199895,AAUJ-AS,Arab American University,PS
 199896,SILVERMEDIA,drEryk S.A.,PL
-199897,VEXTA-FIBER,Vexta Data Solutions LLC,US
+199897,VEXTA-DATA-SOLUTIONS,Vexta Data Solutions LLC,US
 199898,BG-HAEMIMONT1,Haemimont AD,BG
 199899,GORIWEB,GEOCOM LLC,GE
 199900,ASN-BEDSYS,Bedriftssystemer AS,NO
@@ -101440,7 +101441,7 @@ asn,handle,description,country-code
 218586,UK-ZOHOCORPORATION,ZOHO Corporation B.V,NL
 218587,FL456-AS,FLARELABS LTD,GB
 218588,YD-AS,Yurii Diachenko,UA
-218589,DATAPATH-AS,Jan Benes,CZ
+218589,NOVERIC,Jan Benes,CZ
 218590,LD1,David Lowes,IL
 218591,BYTEHOST,Aaron Janssen,DE
 218592,VAMP-NETWORK,Impact Trading & Consulting GmbH,CH
@@ -124882,7 +124883,7 @@ asn,handle,description,country-code
 401916,NLY-NAM,Annaly Capital Management Inc.,US
 401917,SUNY-COBLESKILL,The State University of New York College of Agriculture and Technology at Cobleskill,US
 401918,HUA-8-ASN-01,Humboldt Utilities Broadband,US
-401919,AS401919,Pinehurst Networks,US
+401919,LCHH-CLOUD,Pinehurst Networks,US
 401920,MOW-MT,Montana Outback Wireless Inc.,US
 401921,GRACE,Grace Money Co.,US
 401922,MIXBOOST,VERYBOOST INC,US
@@ -125659,7 +125660,7 @@ asn,handle,description,country-code
 402693,VAST,Vast Inc,US
 402694,PRIMARY-ASN-1,Primary,US
 402695,SPUZE,SPUZE LLC,US
-402696,AS402696,Elkhorn Technologies LLC,US
+402696,ET-PNHRST,Elkhorn Technologies LLC,US
 402697,IMTX-01,IMTX Holdings LLC,US
 402698,MINUTE-01,Minute,US
 402699,NEBURST,Neburst LLC,US

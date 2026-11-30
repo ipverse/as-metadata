@@ -14,7 +14,7 @@ Perfect for offline lookups, network analysis, threat intelligence, or any proje
 
 ## Update notes
 
-- **2026-11-30**: Documented `stats.ipv4.totalAddresses`. `stats.ipv6.totalAddresses` is now `null`: the IPv6 address count does not fit a 64-bit integer and was capped at `9223372036854775807` for every AS. Compute it from the per-AS prefix list in [as-ip-blocks](https://github.com/ipverse/as-ip-blocks) (`as/<asn>/ipv6-aggregated.txt`) if needed.
+- **2026-11-30**: `stats.ipv6.totalAddresses` is now `null`: the IPv6 address count does not fit a 64-bit integer and was capped for every AS. Compute it from the per-AS prefix list in [as-ip-blocks](https://github.com/ipverse/as-ip-blocks) (`as/<asn>/ipv6-aggregated.txt`) if needed.
 - **2026-03-04**: Added `metadata.lastModified` and `stats.prefixesLastModified` change-tracking timestamps; all timestamp fields now use date-only format (`yyyy-MM-dd`) to reduce file size
 - **2026-02-08**: Added `category` (e.g. `isp`, `hosting`, `government_admin`) and `networkRole` (e.g. `tier1_transit`, `stub`) fields to AS metadata
 - **2026-01-27**: Added `providerAsns` field with list of upstream transit provider ASNs

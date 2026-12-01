@@ -5263,7 +5263,7 @@ asn,handle,description,country-code
 5601,KUNGLIGA-TEKNISKA-HOGSKOLAN,Kungliga Tekniska Hogskolan,SE
 5602,AS-IRIDEOS-KP,Retelit Digital Services S.p.A.,IT
 5603,SIOL-NET,Telekom Slovenije d.d.,SI
-5604,FREEDOMTOSURF,TalkTalk Communications Limited,GB
+5604,FREEDOMTOSURF,Telecomms Remainco Limited,GB
 5605,NETUSE,NetUSE AG,DE
 5606,GTS-BACKBONE,GTS Telecom SRL,RO
 5607,BSKYB-BROADBAND-AS,Sky UK Limited,GB
@@ -6347,7 +6347,7 @@ asn,handle,description,country-code
 6724,STRATO,Strato GmbH,DE
 6726,AS-BENESTRA-BACKUP,SWAN a.s.,SK
 6727,EASYNET-FRANCE,GTT - EMEA Ltd.,GB
-6728,NILDRAM,TalkTalk Communications Limited,GB
+6728,NILDRAM,Telecomms Remainco Limited,GB
 6729,DEMENIN-AS,DEMENIN B.V.,NL
 6730,SUNRISE,Sunrise GmbH,CH
 6731,COMSTAR-AS,MTS PJSC,RU
@@ -8011,7 +8011,7 @@ asn,handle,description,country-code
 8581,UOI,University Of Ioannina,GR
 8582,GTT-AS,GTT Communications Netherlands B.V.,NL
 8585,INTERNET-CG,Crnogorski Telekom a.d.Podgorica,ME
-8586,OBSL-AS,TalkTalk Communications Limited,GB
+8586,OBSL-AS,Telecomms Remainco Limited,GB
 8587,INFRACOM-AS,Infracom Holding B.V.,NL
 8588,JD-ABRA-EU-AS,Abra S.A.,PL
 8590,BAYERISCHE-MOTOREN-WERKE,Bayerische Motoren Werke Aktiengesellschaft,DE
@@ -8383,7 +8383,7 @@ asn,handle,description,country-code
 9100,ASPECTRA,Convotis Schweiz AG,CH
 9103,ZIELMAN-EDU-AS,Uniwersytet Zielonogorski,PL
 9104,CLIO-AS,Clio S.R.L,IT
-9105,TISCALI-UK,TalkTalk Communications Limited,GB
+9105,TISCALI-UK,Telecomms Remainco Limited,GB
 9107,IOS-NET,Adman LLC,RU
 9108,ABXNET,Abraxas Informatik AG,CH
 9110,AGTELECOM-AS,AMT GROUP TELECOM Limited Liability Company,RU
@@ -11737,7 +11737,7 @@ asn,handle,description,country-code
 12703,PULSANT-AS,Pulsant (Scotland) Ltd,GB
 12705,PFES,PJSC Rostelecom,RU
 12706,FUIB-NET,Public JSC First Ukrainian International Bank,UA
-12708,ONETEL-AS,TalkTalk Communications Limited,GB
+12708,ONETEL-AS,Telecomms Remainco Limited,GB
 12709,MELITACABLE,Melita Limited,MT
 12712,NIC,Elisa Oyj,FI
 12713,OTEGLOBE,Ote SA (Hellenic Telecommunications Organisation),GR
@@ -12110,7 +12110,7 @@ asn,handle,description,country-code
 13282,FINANZINFORMATIK-AS-NSA,Finanz Informatik GmbH & Co. KG,DE
 13283,BJB1-AS,Bank Julius Baer & Co. AG,CH
 13284,BRT-AS,Playnet S.R.L.,IT
-13285,OPALTELECOM-AS,TalkTalk Communications Limited,GB
+13285,OPALTELECOM-AS,Telecomms Remainco Limited,GB
 13287,NIXVAL,FALBOX S.L. trading as NIXVAL,ES
 13289,ASIWELT,Krick Management GmbH trading as iWelt GmbH + Co. KG,DE
 13292,WILLIBALD-HAMBAMMER-TRADING,Willibald Hambammer trading as BK-DAT Electronics e.U.,AT
@@ -14670,7 +14670,7 @@ asn,handle,description,country-code
 16181,MEREZHA,Merezha LLC,UA
 16182,ERSTE-BANK-POLSKA-S-A,Erste Bank Polska S.A.,PL
 16184,LUKAKP-AS,LUKA KOPER pristaniski in logisticni sistem delniska druzba,SI
-16185,RINGNETT-NORWAY,MODUM KABEL-TV AS,NO
+16185,RINGNETT-NORWAY,MODUM FIBER AS,NO
 16186,ASN-SSC,IP Group AS,NO
 16188,PUNKT,punkt.de GmbH,DE
 16189,AS-KLEEGROUP,KLEE SA,FR
@@ -22872,7 +22872,7 @@ asn,handle,description,country-code
 25342,KUONI-AS,DERTOUR Suisse AG,CH
 25343,COVENTRY-AS,Coventry University,GB
 25344,TECHNOFUTUR-AS,Technofutur TIC ASBL,BE
-25346,TISCALI-AS,TalkTalk Communications Limited,GB
+25346,TISCALI-AS,Telecomms Remainco Limited,GB
 25349,ASN-ACADEMSET,Academset Ltd,KZ
 25350,ASN-NUOVOPIGNONE,Nuovo Pignone International S.r.l,IT
 25351,BROADNET-NO-AS,GLOBALCONNECT AS,NO
@@ -28184,7 +28184,7 @@ asn,handle,description,country-code
 31483,ERTELECOM-DC-AS,JSC ER-Telecom Holding,RU
 31484,WESTCALL-AS,JSC ER-Telecom Holding,RU
 31486,VERITEKNIK,Veriteknik Bilisim Basin Ve Yayin Limited Sirketi,TR
-31487,VARTECONLINE,TalkTalk Communications Limited,GB
+31487,VARTECONLINE,Telecomms Remainco Limited,GB
 31489,PIB-AS,PJSC ProminvestBank,UA
 31490,NETIX-MGMT-AS,NetIX Communications JSC,BG
 31492,UZSCI-AS,UZSCINET,UZ
@@ -39119,7 +39119,7 @@ asn,handle,description,country-code
 44133,IPAX-AS,IPAX GmbH,AT
 44134,BOLIGNET-AS,BOLIGNET A/S,DK
 44135,ASKAA,IP Karsaev Alexey Alexandrovich,RU
-44136,ASODERLAND,ODERLAND Webbhotell AB,SE
+44136,ASODERLAND,Oderland Webbhotell AB,SE
 44137,SYGRID-AS,Sergei Gridenko,RU
 44138,ANB-ASN,Arab National Bank Saudi Stock Co.,SA
 44139,SIPAERO-AS,LLC SIMFEROPOL INTERNATIONAL AIRPORT,RU
@@ -42103,7 +42103,7 @@ asn,handle,description,country-code
 47443,MAGNET-NEWORKS-UK,Magnet Networks Limited,IE
 47444,NOVARTIS-EA,Novartis AG,CH
 47445,RIPN-RU-RND,Join-stock company Internet ExchangeMSK-IX,RU
-47446,BCG-AS,Barclays Bank lreland PLC,IE
+47446,BCG-AS,Barclays Europe SE,IE
 47447,TTM,23M GmbH,DE
 47448,PRTY-AS,Entain Corporate Services Limited,GI
 47450,SIMFONY-AS,iBasis IoT Europe B.V.,NL
@@ -43432,7 +43432,7 @@ asn,handle,description,country-code
 48921,VEROTEL-AS,Yoursafe Holding B.V.,NL
 48922,DME-TEL-AS,Domodedovo IT Services LLC,RU
 48923,ISP-LECOS-AS,Lecos Online Ltd.,UA
-48924,SOFTERIUM-AS,Global Software Investment OU,EE
+48924,PLEXELO-AS,Global Software Investment OU,EE
 48925,VIBEGAMES,VibeGAMES B.V.,NL
 48926,PE3NY-AS,Pe3ny Net s.r.o.,CZ
 48927,ESEVEN,ESEVEN DevOps GmbH,DE
@@ -43670,7 +43670,7 @@ asn,handle,description,country-code
 49188,THREE-A-HUB,Three A Hub EOOD,BG
 49189,ILJOJANET-AS,Joonas Ahonen trading as ILJOJA Networks,FI
 49190,XCOMPARTNERS-AS,Leon Sp. z o.o.,PL
-49191,SOFTERIUM-AS,Global Software Investment OU,EE
+49191,PLEXELO-AS,Global Software Investment OU,EE
 49192,OPENFACTORY-SECONDARY,Openfactory GmbH,CH
 49193,AS-UNIFON,Unifon AS,NO
 49196,PL-INSYS-AS,Big Blue Marble Sp. z o.o.,PL
@@ -53620,7 +53620,7 @@ asn,handle,description,country-code
 60254,GLS-IT-SERVICE-AS,GLS IT Services GmbH,DE
 60255,INTERNETTYUK,Internetty Ltd,GB
 60256,MEGANETWORK-ASN,E-Money Net Developers 24 Company Private Joint Stock,IR
-60257,OB-TELECOM-LIMITED,TalkTalk Communications Limited,GB
+60257,OB-TELECOM-LIMITED,Telecomms Remainco Limited,GB
 60258,ENGINET-AS,ENGINET LLC,AZ
 60259,SIMAFELAGID-ASN,Nova hf,IS
 60260,IT-ITMTELEMATICA-AS,Media-Live Srl,IT
@@ -61279,7 +61279,7 @@ asn,handle,description,country-code
 134995,IZONE-AS-AP,I. ZONE PVT. LTD.,NP
 134996,EXA-NET-AS-AP,BSITC PHILS. INC.,PH
 134997,YFNET-AS-AP,YFNET,US
-134998,GREENPACKET-AS-AP,Green Packet Global Pte. Ltd.,SG
+134998,GALAXYONE-AS-AP,GALAXY ONE NETWORK PTE. LTD.,SG
 134999,AAL-AS-AP,Adelaide Airport Limited,AU
 135000,FIBERLINKBD-AS-AP,Fiber Link BD,BD
 135001,MNL-AS-AP,Mazeda Networks Limited,BD
@@ -68257,7 +68257,7 @@ asn,handle,description,country-code
 142021,NBORB-AS-AP,National Board of Revenue Bangladesh,BD
 142022,CWF-AS-AP,CRYSTAL WATERS FIBRE PTY LTD,AU
 142023,NEXUSMONGOLIA-AS-AP,NEXUS,MN
-142024,HGCICLE-AS-AP,HGC GLOBAL COMMUNICATIONS (CAMBODIA) COMPANY LIMITED,KH
+142024,HGC-ITL-AS-AP,HGC Global Communications Limited,HK
 142025,VINFAST-VN,VINFAST Production and Trading Joint Stock Company,VN
 142026,ISMOPTELTD-AS-AP,ISMO Pte. Ltd.,SG
 142027,TASKUS-AS-AP,TaskUs India Private Limited,IN
@@ -78423,6 +78423,7 @@ asn,handle,description,country-code
 152233,TRIZN-AS,trizn inc.,KR
 152234,GGSTS-AS,GYEONGGI TRANSPORT CORPORATION,KR
 152235,SBISBDR-AS,SBI SAVINGS BANK,KR
+152268,JBFG-AS,JB Financial Group,KR
 152269,KCUNPL-AS,KCUNPL,KR
 152270,TOSSVAN-AS,tossvan,KR
 152271,DBLIFEINSURANCE-AS,DB Life Insurance,KR
@@ -81289,6 +81290,11 @@ asn,handle,description,country-code
 155144,DPL-AS-AP,DATAGENNIE PRIVATE LIMITED,IN
 155145,JKNETWORKS-AS-AP,JK Networks (Private) Limited,PK
 155146,RRFONLINE-AS-AP,RRF ONLINE,BD
+155147,IDNIC-SDTI-ID,PT Sahabat Digital Telekomunikasi Indonesia,ID
+155148,IDNIC-NIAOU-ID,PT Gunung Jimat Group,ID
+155149,IDNIC-DACENID-ID,PT DATA CENTER PROVIDER,ID
+155150,IDNIC-AXIONET-ID,PT AXIONET TEKNOLOGI INDONESIA,ID
+155151,IDNIC-TIERRANET-ID,PT TIERRA MEDIA NETWORK,ID
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -83647,7 +83653,7 @@ asn,handle,description,country-code
 199161,PKO-NHO-AS,OOO PKO NEFTEHIMOBORUDOVANIE,RU
 199162,WIFINETCOM,Wifinetcom srl,IT
 199163,UBL-IS-ASN,DATAGROUP Operations GmbH,DE
-199164,TIPICALL-AS,TalkTalk Communications Limited,GB
+199164,TIPICALL-AS,Telecomms Remainco Limited,GB
 199165,SHIBBOLEET-AS,Shibboleet Ltd,GB
 199166,NENASAL,NENASAL D.O.O,BA
 199167,AZNETWORK-AS,AZNETWORK SAS,FR
@@ -83764,7 +83770,7 @@ asn,handle,description,country-code
 199280,MEGAPAGE,Megapage LLC,RU
 199281,ASUI-OPENRURAL-IXP-A,Asociacion de Consumidores y Usuarios de Informacion (ASUI),ES
 199282,SOFLAN-AS,Sofia Lan EOOD,BG
-199283,UKSCOMMS-AS,STRUCTURED COMMUNICATIONS LIMITED,GB
+199283,UKSCOMMS-AS,Southern Communications Ltd,GB
 199284,ENCOLINE,Thueringer Netkom GmbH,DE
 199285,CONARX,Conarx Ltd,GB
 199286,ANS-AS,Abtec Network Systems LTD,GB
@@ -85381,7 +85387,7 @@ asn,handle,description,country-code
 200906,MCT,MCT SAS,FR
 200907,INTERNETSERVICE-AS,Internet Service OOO,RU
 200908,INTERMANAGED,Invermae Solutions SL,ES
-200909,WUNDERMAN-THOMPSON-TECHNOLOGY-ASN,Wunderman Thompson Technology Sp. z o.o.,PL
+200909,WUNDERMAN-THOMPSON-TECHNOLOGY-ASN,WPP Enterprise Solutions Sp. z o.o.,PL
 200910,SOKOLOW,SOKOLOW SPOLKA AKCYJNA,PL
 200911,ESSERS-AS,H. Essers en Zonen International Transport N.V.,BE
 200912,KRAUSE-AS,Joel Krause,DE
@@ -87401,7 +87407,7 @@ asn,handle,description,country-code
 202931,VIC-GRUP-SRL,Vic Grup SRL,MD
 202932,QUANZA-CONNECT,Quanza B.V.,NL
 202933,COMLINK-FR,Comlink SAS,FR
-202934,MUNTEANU-AS,SINCITY HOSTING LLC,US
+202934,SINCITY-AS,SINCITY HOSTING LLC,US
 202935,IT-PRO-AS,IT PROTECTION LLC,UA
 202936,SATPOL-AS,Satpol Plus Sp. z o.o.,PL
 202937,UK-SCRIPPS,Discovery Corporate Services Limited,GB
@@ -87523,7 +87529,7 @@ asn,handle,description,country-code
 203053,CLAUSWEB,CLAUS WEB srl,RO
 203054,ORG-TCL96-RIPE,TownFibre Connect Ltd,GB
 203055,MEGA-LIMITED-AS,Datacenter Luxembourg S.A.,LU
-203056,TTBNGVS,TalkTalk Communications Limited,GB
+203056,TTBNGVS,Telecomms Remainco Limited,GB
 203057,ORG-VL468-RIPE,VillageNet Ltd,GB
 203058,TIMS,TIMS Systemes SAS,FR
 203059,VION-AS,Consorzio Energetico Val Venosta Soc. Coop.,IT
@@ -88976,7 +88982,7 @@ asn,handle,description,country-code
 204512,AS1NCE,1nce GmbH,DE
 204513,SERCOM,SERCOM INFORMATICA S.L,ES
 204514,EURASIA-INSURANCE-AS,Eurasia Insurance JSC,KZ
-204515,CRANS,Association Crans,FR
+204515,CRANS,Association pour l'union des reseaux des residences etudiantes (AURORE),FR
 204516,CAPLASER,CAPLASER SA,FR
 204517,PVCP,GIE PVCP Services,FR
 204518,LOVENET,Shiyu Zhou,CN
@@ -90997,7 +91003,7 @@ asn,handle,description,country-code
 206548,TLAP-ZCOM,ZCOM.cz s.r.o,CZ
 206549,RTL2-FERNSEHEN,RTL2 FERNSEHEN GMBH & CO. KG,DE
 206550,CTCSAL,CTC SAL,LB
-206551,BUTTER,Thomas Butter,DE
+206551,BUTTER,Huangyou Verwaltungs GmbH,DE
 206552,ITNS-COLOCATION,SC ITNS.NET SRL,MD
 206553,HIKMA,Al-Hikma Pharmaceuticals LLC,JO
 206554,CNXA,Connexa A/S,DK
@@ -97639,7 +97645,7 @@ asn,handle,description,country-code
 213253,MAEL-GRAMAIN,MAEL GRAMAIN,FR
 213254,GSJZ,GSJZ (CHINA) TECHNOLOGY CO. LIMITED,HK
 213255,KT-PL,Krzysztof Toczyski,PL
-213256,CLOUDTASN,Amal Kabha trading as Computerisation and Bookkeeping Services,IL
+213256,CLOUDTASN,A.M.K Cloud Technologies ltd,IL
 213257,AS213257,Meric Internet Teknolojileri A.S.,TR
 213258,CHYUS-NET-1,Cherkasov Yuriy Sergiyovuch,RU
 213259,H3G-AUSTRIA-S,Hutchison Drei Austria GmbH,AT
@@ -98369,7 +98375,7 @@ asn,handle,description,country-code
 213988,NEROX,Lars Strandos,NO
 213989,DESIGNEDBY-SCOT,Scott Luty,GB
 213990,AOFB,AOFB Telecom Networks Ltd,GB
-213991,BCG2-AS,Barclays Bank lreland PLC,IE
+213991,BCG2-AS,Barclays Europe SE,IE
 213992,PRIMOX-AS,PRIMOX LLC,US
 213994,DESTAKBUBBLE,DESTAKBUBBLE LDA,PT
 213995,FROSTYHOSTING-AS,Belenkii Ivan Alexandrovich,RU
@@ -100804,6 +100810,27 @@ asn,handle,description,country-code
 216473,NET-HOST,Bashinskii Vadim Ruslanovich,KZ
 216474,AS-SERVERMANAGEMENTPANEL,Moritz Mantel trading as Nerdscave,DE
 216475,NKTELECOM,NKtelecom INC,US
+217931,BREPO,Brepo Sp. z o.o.,PL
+217932,UP-LED-AS,UP LED sp. z o. o.,PL
+217933,ANGEL-NET,ANGEL MESH LTD,GB
+217934,TECHDUCK,TechDuck Inc.,US
+217935,VENTRIXA-DIGITAL,VENTRIXA DIGITAL LTD,GB
+217936,AI7KU,Panagiotis Michail Plessas,GR
+217937,FR-VICTORBOISRA-20261127,Victor Boisrame,FR
+217938,KL-KDP,Kaspersky Lab Switzerland GmbH,CH
+217939,ANYHOP-AS,ANYHOP LTD,GB
+217940,MY-NETWORK,SEUNGHWAN GWON,KR
+217941,OVH-TEST,OVH SAS,FR
+217942,BEA-AS,Bayanova Elizaveta Alekseevna,RU
+217943,IRAQISYSTEM-LLC,Iraqi system company for information technology and modern techniques Ltd,IQ
+217944,TJ-PESHARAVIASR-20261114,Pesharavi Asr LLC,TJ
+217945,WEXNET,ILIA KARAKULOV,RU
+217946,BWN-AS,JIANG Zhouyuan,CN
+217947,MADOKA-NETWORK,Dmitrii Pavlidi,RU
+217948,VELANTIS,Velantis Ltd.,BZ
+217949,DEDINETWORKS,Dedi Networks LTD,GB
+217950,AS3303,HUPAC INTERMODAL SA,CH
+217951,CLICKUSTA,LLC CLICKUSTA,AZ
 217952,BLUEHORIZON,BlueHorizon Data Limited,SC
 217953,KRUSINEK-AS,Krzysztof Rusinek,PL
 217954,TES286-AS,Xin Hu,CN
@@ -113995,6 +114022,7 @@ asn,handle,description,country-code
 275329,GIGA-10-INTERNET,GIGA 10 INTERNET LTDA,BR
 275330,J-F-PONTES,J F PONTES LTDA,BR
 275331,MONTKNET-SERVICOS-TELECOMUNICACOES,MONTKNET SERVICOS DE TELECOMUNICACOES LTDA,BR
+275333,AS275333,Unknown AS 275333,XX
 275549,JUAN-CARLOS-CARDENAS-CEBALLOS,JUAN CARLOS CARDENAS CEBALLOS,MX
 275550,CABLENET-SAN-LUIS-POTOSI,CABLENET DE SAN LUIS POTOSI,MX
 275552,JOSE-NEZAHUALCOYOTL-CASTANEDA,JOSE NEZAHUALCOYOTL CASTAÑEDA MORAN,MX

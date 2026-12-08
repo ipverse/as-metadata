@@ -31666,7 +31666,7 @@ asn,handle,description,country-code
 35507,BEGASOFT-AS,BEGASOFT AG,CH
 35508,TERANET,Defence.me LLC,RU
 35509,TURKCELL-DIGITAL-SERVICES,Superonline Iletisim Hizmetleri A.S.,TR
-35511,AS-SKYNET-B2B,SkyNet Ltd.,RU
+35511,IWAN,SkyNet Ltd.,RU
 35512,WARBA-BANK-AS,Zajil International Telecom Company KSCC,KW
 35514,GEOX,GEOX S.P.A.,IT
 35515,EVH-AS,IT-Consult Halle GmbH,DE
@@ -32974,7 +32974,7 @@ asn,handle,description,country-code
 36921,DOPC-AS-NGN,DIRECT ON PC LTD,NG
 36922,UBA-AS,United Bank for Africa,NG
 36923,SWIFTNG-ASN,SWIFT NETWORKS LIMITED,NG
-36924,GVA-CANALBOX,GVA Cote d'Ivoire SAS,CI
+36924,CANAL-TELECOM-COTE-DIVOIRE,GVA Cote d'Ivoire SAS,CI
 36925,ASMEDI,MEDITELECOM,MA
 36926,CKL1-ASN,Airtel Networks Kenya Limited,KE
 36927,LINKSERVE,ASN for Linkserve,XX
@@ -34366,7 +34366,7 @@ asn,handle,description,country-code
 38594,INNODATA-NDA-AS-IN,Innodata-Isogen India Pvt Ltd,IN
 38596,INNODATA-MDE-AS-PH,Innodata-Isogen India Pvt Ltd,IN
 38597,NSWESA-AS-AP,NSW Education Standards Authority,AU
-38598,ILLUMINATE-ANYCAST-AS,Illuminate Internet Services Pty Ltd,AU
+38598,DHILL-AU-AS,HOSTCENTRAL,AU
 38599,RPS-AS-AP,TRUE INTERNET CORPORATION CO. LTD.,TH
 38600,SMART-AXIATA-KH,Smart Axiata Co. Ltd.,KH
 38601,NOC-AS-AP,Office of Info.Tech. Admin. for Educational Development,TH
@@ -38741,7 +38741,7 @@ asn,handle,description,country-code
 43689,FCA,Patron Technology Persia Ltd,IR
 43690,SPB-IX-RS,Join-stock company Internet ExchangeMSK-IX,RU
 43692,ZD-AS,ZD Communications Oy,FI
-43693,AS-SKYNET-T800,SkyNet Ltd.,RU
+43693,BCI,SkyNet Ltd.,RU
 43696,TELEMIR-AS,LLC Telemir,RU
 43697,GOVERN-DE-LES-ILLES-BALEARS,Govern de les Illes Balears,ES
 43698,ARIEGE-TELECOM-AS,Ariege Telecom,FR
@@ -48333,7 +48333,7 @@ asn,handle,description,country-code
 54317,WOODSROGERSPLC-USA,Woods Rogers PLC,US
 54318,ONEGUARD-HOME-WARRANTIES,OneGuard Home Warranties,US
 54319,ARXSYSTEMS-ASN01,Arxsystems.Io LLC,US
-54320,CATHRIX-TRANSIT,Cathrix Network Inc.,CA
+54320,CATHRIX-SERVICES,Cathrix Network Inc.,CA
 54321,COMPUTEX,ENETSolutions L.L.C,US
 54322,NBGA-AS,Namco Bandai Games America,US
 54323,MMC-AS-NOV2011,Maimonides Medical Center,US
@@ -53809,7 +53809,7 @@ asn,handle,description,country-code
 60466,INTROLAN-INTERNET,INTROLAN Marzenna Barbara Bronakowska,PL
 60467,SWITCH-CERT,SWITCH,CH
 60468,TVKG,Zaklad Uslug Telewizji Kablowej Leslaw Dorobek,PL
-60470,AS-SKYNET-COUNTRY,SkyNet Ltd.,RU
+60470,COL,SkyNet Ltd.,RU
 60471,MOBITEL-BGP,Mobitel sh.p.k.,AL
 60472,IPRONTO,Fiber Crew B.V.,NL
 60473,CTI,LLC CTI,RU
@@ -54029,7 +54029,7 @@ asn,handle,description,country-code
 60703,MULTIDIST-AS,MULTIDIST SARL,FR
 60704,INETRO-AS,CTD JSC,RU
 60705,ABI-NET,ABI24 Sp. z o.o.,PL
-60706,ASN-SARDWIFI,SARDEGNA WIFI SRL,IT
+60706,ASN-SARDWIFI,Sardegna WiFi SRL,IT
 60707,KAPTEYANAS,Kapteyan Bilisim Teknolojileri Sanayi ve Ticaret A.S,TR
 60708,KAZNIC-AS,KazNIC Organization,KZ
 60709,TGIE-AS,Transilvania General Import Export S.R.L.,RO
@@ -56336,7 +56336,7 @@ asn,handle,description,country-code
 63237,UDEMY,Udemy,US
 63238,UPTEL,Upchurch Telecom & Data Inc.,US
 63239,PROJUC,AT&T Services Inc.,US
-63240,OSNPRW,OSNET,PR
+63240,OSN-IRBHL,OSNET,PR
 63241,GLP,Global Liquidity Partners LLC,US
 63242,AS-CMN-LS,Metronet,US
 63243,SYNERGENT,Synergent,US
@@ -65968,7 +65968,7 @@ asn,handle,description,country-code
 139722,FRIENDSCABLENET-AS-AP,Friends Cable Net,BD
 139723,CLOUDCONNECT-AS-AP,Cloud Connect WA Pty Ltd,AU
 139724,THAITOBACCO-AS-AP,Tobacco Authority of Thailand,TH
-139725,HP2U-AS-AP,E-global Innovative Sdn Bhd,MY
+139725,EXABYTES-AS-AP,Exa Bytes Network Sdn.Bhd.,MY
 139726,GYC-AS-AP,Guangdong Yunjie Communication Co. Ltd.,CN
 139727,HARVEST-AS,Harvest International Development (HK) Limited,HK
 139728,P3C-AS-AP,Planet Three Communication,BD
@@ -65976,7 +65976,7 @@ asn,handle,description,country-code
 139730,FINEXUS-AS-AP,FINEXUS INTERNATIONAL,MY
 139731,HNBP-AS-AP,Hatton National Bank PLC,LK
 139732,CASA-AS-AP,Civil Aviation Safety Authority,AU
-139733,HP2U-AS,E-global Innovative Sdn Bhd,MY
+139733,EXABYTES-AS-AP,Exa Bytes Network Sdn.Bhd.,MY
 139734,YTXC-AS-AP,Akari Networks Limited,HK
 139735,PACEIT1-AS-AP,PACE IT,BD
 139736,APEXHOST-AS-AP,Apexhost Pty Ltd,AU
@@ -73028,6 +73028,7 @@ asn,handle,description,country-code
 146800,GZZHURUI,Guangzhou Zhurui Information Technology Co. Ltd,CN
 146801,BSHH-CN,BSB Home Appliances Holding China Co. Ltd.,CN
 146802,CBN-YN,China Broadcasting Network Yunnan Co. Ltd,CN
+146804,CNISP-UNION-TECHNOLOGY-CO-LTD,CNISP-Union Technology (Beijing) Co. Ltd,CN
 146805,YTBIGDATA,Yantai Municipal Big Data Bureau,CN
 146806,CLOUD-UNICOM-NET,Beijing Yunlian Interactive Technology Co. Ltd.,CN
 146807,DC-SCIENCE,Shanghai Data Center Science Co. Ltd,CN
@@ -81318,6 +81319,9 @@ asn,handle,description,country-code
 155165,SOFTINSIGHTIT-AS-AP,Soft Insight IT,BD
 155166,IDNIC-ALINIA-ID,PT Alina Telekomunikasi Network,ID
 155167,OPALTEL1-AS-AP,OPALTEL (PRIVATE) LIMITED,PK
+155168,IDNIC-SBN-ID,PT Sang Basawara Nusantara,ID
+155169,IDNIC-GANKA-ID,PT Ganka Vida Tara,ID
+155171,M3CL-AS-AP,3NET COMPANY LIMITED,MM
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -83178,7 +83182,7 @@ asn,handle,description,country-code
 198661,MAVNETWORKS-AS,Ksenia Becker,DE
 198662,IREMNET,IREMNET TELEKOMUNIKASYON TEKNOLOJI SAN ve TIC LTD STI,TR
 198663,NEXARUBENET,JIHAN KIM trading as Nexarube,KR
-198664,SYSTEMAT-DIGITAL-HUB,Systemat Cloud Solutions S.A.,BE
+198664,SYSTEMAT-DIGITAL-HUB,Systemat Holding NV,BE
 198665,HARVEAST-AS,HarvEast Holding LLC,UA
 198666,INFO-ZONE-ISP,Information Zone Company For Internet & Computer Services - Ltd. Co.,IQ
 198667,RADIOC,JSC InterMedia,RU
@@ -90200,7 +90204,7 @@ asn,handle,description,country-code
 205714,TELE2HR,Telemach Hrvatska d.o.o.,HR
 205715,AS-FITELNETWORK,Fitel Network S.L.,ES
 205716,APPLICO-AS,Applico Digital Lab S.r.l.,IT
-205717,VASH-DOHOD-AS,LLC NARODNAYA KASSA,RU
+205717,VASH-DOHOD-AS,LLC GK DENGA,RU
 205718,ALCORT,ALCORT INGENIERIA Y ASESORIA S.L.,ES
 205719,FORESTSNET,FORESTSNET LTD,GB
 205720,MALTAT,LLC Maltat,RU
@@ -92428,7 +92432,7 @@ asn,handle,description,country-code
 207959,XSSERVER,XSServer GmbH,DE
 207960,AS-TRANSRIGHTS,AS207960 Cyfyngedig,GB
 207961,STARALLIANCE-CLOSED,Star Alliance Services GmbH,DE
-207962,AS5586,Kroell Bernhard,AT
+207962,GIGANET-AT,Kroell Bernhard,AT
 207963,ONEHOST-ASN,IP Interactive UG,DE
 207964,GI-GROUP,Gi Group Holding S.p.A,IT
 207965,ETIENNE-LABAUME,ETIENNE LABAUME,GB
@@ -100833,6 +100837,27 @@ asn,handle,description,country-code
 216473,NET-HOST,Bashinskii Vadim Ruslanovich,KZ
 216474,AS-SERVERMANAGEMENTPANEL,Moritz Mantel trading as Nerdscave,DE
 216475,NKTELECOM,NKtelecom INC,US
+217861,BRINIS-NETWORKS,BRINIS MOHAMMED NADJIB,DZ
+217862,ZAKARPATPOLYTECH-AS,Zakarpatpolyteh LLC,UA
+217863,GREGOIRE-LEFEBURE,Gregoire Lefebure,FR
+217864,TELARO,Limited Liability Partnership Telaro,KZ
+217865,TWINTC-AS,TWIN TC LLC,SY
+217866,SEVENTECH-AS,SevenTech LLC,BY
+217867,STRATLINE,Gursharanpreet Singh,IN
+217868,SHIMA-RESEARCH,SHIMA RESEARCH LLC,US
+217869,SERGEJS-AS,Sergejs Ginko,LV
+217870,BGPNEST,Catalin Rusu,MD
+217871,TERO-NETWORKS-AS,Tero Networks Ltd,GB
+217872,LAURANET,Laura Vuurens,NL
+217873,JABA,Jaba AS,NO
+217874,NESTLE-AS,Nestle Russia LLC,RU
+217875,ECSO-CLOUD,Robin Holl,DE
+217876,ASSDK1,Sueddeutsche Krankenversicherung a.G.,DE
+217880,WEISELOWSKI,Lucas Weiselowski,DE
+217881,WEIRDHOST,TAO YUNHAI trading as Weirdhost,KR
+217882,MOUNT-ONCE,Timofey Drizgalovich,RU
+217883,BARRAGE-NORDX-AS,Barrage Nordx AB,SE
+217884,SHINENETWORKS,ShineNET LTD,GB
 217885,NAING,NAING S.A.S,CO
 217886,RETN-NETWORKS-KZ,RETN Networks KZ Limited,KZ
 217887,YZSUNUCUM,Ufuk Ince trading as YzSunucum,TR
@@ -100960,7 +100985,7 @@ asn,handle,description,country-code
 218009,AVENOR-NET,AVENOR NETWORKS LTD,GB
 218010,UNIONBYTE-AS,UNIONBYTE IT LIMITED,GB
 218011,NECRON-NETWORK,Wang Yucheng,CN
-218012,SCALEWAY-TRANSACTIONAL-EMAIL,SCALEWAY ITALIA S.R.L.,IT
+218012,SCALEWAY-TRANSACTIONAL-EMAIL,Scaleway Italia S.R.L.,IT
 218013,CHAOS-NETWORKS,Cian Breton Legeay,FR
 218014,DREAMAD-TECHNOLOGY-LIMITED,DREAMAD TECHNOLOGY LIMITED,HK
 218015,APPMATRIX-TECHNOLOGIES-AS,Shubhkaran Trading as APPMATRIX TECHNOLOGIES,IN
@@ -101049,7 +101074,7 @@ asn,handle,description,country-code
 218098,ALBISTECH,AlbisTech Kft.,HU
 218099,NUMLOCK-AS,NUMLOCK LLC,AM
 218100,QUICKMETAL-AS,QuickMetal LLC,US
-218101,KATIA-ESPOSITO,Katia Esposito,NL
+218101,KATNET,Katia Esposito,NL
 218102,F22LABS,F22Labs s.r.o.,CZ
 218103,ISMAIL-KUCUK,ISHAK KUCUK,TR
 218104,ORANGE-BELGIUM-ISP-AS,Orange Belgium SA,BE
@@ -116368,6 +116393,7 @@ asn,handle,description,country-code
 329856,ANDD1,Agence Nationale de Digitalisation de l'Etat,GN
 329857,PRIDE-BANK-LIMITED,Pride Bank Limited,UG
 329858,WEB-TRIBE-LIMITED,WEB TRIBE LIMITED,KE
+329859,LOOPBACK-TECHNOLOGIES,LOOP BACK TECHNOLOGIES LIMITED,KE
 393216,UCC-EDU-AS,UCNJ Union College of Union County NJ,US
 393217,ASN4-TELUS,TELUS Communications Inc.,CA
 393218,ORACLE-OC39,Oracle Corporation,US

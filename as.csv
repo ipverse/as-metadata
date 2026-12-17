@@ -3291,7 +3291,7 @@ asn,handle,description,country-code
 3504,MWDSOCA,Metropolitan Water District of Southern California,US
 3505,WINDSTREAM,Windstream Communications LLC,US
 3506,FSU-SCRI,Florida State University,US
-3507,IPSWAT-TEAM,IPSwat LLC,US
+3507,IPSWAT,IPSwat LLC,US
 3508,CENTURYLINK-LEGACY-TW-COMM,Level 3 Parent LLC,US
 3509,NET-CALPUC,California Public Utilities Commission,US
 3510,ERX-RWC-NET,Real World Computing Partnership,JP
@@ -5172,7 +5172,7 @@ asn,handle,description,country-code
 5474,TOBBETU-NET,TOBB Economics and Technology University,TR
 5479,UNI-VILNIUS,Kauno Technologijos Universitetas,LT
 5480,R61NET,State Educational institution for High professional education 'Southern Federal University',RU
-5482,AS5482,AllPoints Fibre Limited,GB
+5482,AS5482,AllPoints Fibre Networks Limited,GB
 5483,MAGYAR-TELEKOM-MAIN-AS,Magyar Telekom Plc.,HU
 5484,CIS,Shabakeh Gostar Shahriyar Co. (Ltd.),IR
 5485,SMARTHELP,SMARTHELP AS,NO
@@ -15710,7 +15710,7 @@ asn,handle,description,country-code
 17310,BVU-2,Point Broadband Fiber Holding LLC,US
 17311,ECMC-BGP,Erie County Medical Center,US
 17313,THECBEGROUP,THE CBE GROUP INC,US
-17314,REDHAT-HOSTED,Red Hat LLC,US
+17314,REDHAT-DC-DFW2,Red Hat LLC,US
 17315,OTELCO-CORP,GoNetSpeed,US
 17316,IN-VPN-PE-ASN,Interac Corp.,CA
 17317,THING5-NA,Thing5 LLC,US
@@ -18466,7 +18466,7 @@ asn,handle,description,country-code
 20187,PASSPORTHEALTH,Passport Health Communications Inc.,US
 20188,GMU1325,Gwynedd Mercy College,US
 20189,AKAMAI-AS,Akamai Technologies Inc.,US
-20190,AS20190,1-800-Flowers.com Inc.,US
+20190,AS20190,Planetart llc,US
 20191,PONTIFICIA-UNIVERSIDAD-CATOLICA,Pontificia Universidad Catolica de Chile,CL
 20192,SIMWOOD-US,Simwood Inc.,US
 20193,MODTECHGROUP,Modular Technology Group L.L.C.,US
@@ -19911,7 +19911,7 @@ asn,handle,description,country-code
 22001,INVITROGEN,Life Technologies Corp.,US
 22002,SYSTEMS-SOLUTIONS-OF-PADUCAH-INC,Systems Solutions of Paducah Inc.,US
 22003,PT-ASN,PALANTIR TECHNOLOGIES INC.,US
-22004,ABOUT-COM,ABOUT INC.,US
+22004,ABOUT-COM,People Inc. Group,US
 22005,VWR,VWR International LLC,US
 22006,PRONSS-PULKCO-AS,PRONSS,US
 22007,TJG-LCO,The Jay Group Inc.,US
@@ -20680,7 +20680,7 @@ asn,handle,description,country-code
 22777,GIBNEY-ANTHONY-FLAHERTY,Gibney Anthony & Flaherty LLP.,US
 22778,REPLICA-OPEN,Grey Market Labs PBC,US
 22779,JERICH-EU,Jerich USA Inc.,US
-22780,ABOUT-COM,ABOUT INC.,US
+22780,ABOUT-COM,People Inc. Group,US
 22781,STRTEC,Strong Technology LLC.,US
 22782,AS1,Texas A&M University,US
 22783,WEBPOWER,WebPower Inc.,US
@@ -20694,7 +20694,7 @@ asn,handle,description,country-code
 22792,MNET,MOUNTAINET,US
 22793,PTSDCS,PTS Data Center Solutions Inc,US
 22794,AQR,AQR CAPITAL MANAGEMENT LLC,US
-22795,ABOUT-COM,ABOUT INC.,US
+22795,ABOUT-COM,People Inc. Group,US
 22796,CCC-HART,Campus Crusade for Christ Inc.,US
 22797,TEASEA,THE ENERGY AUTHORITY,US
 22798,RED-LINK,RED LINK S.A.,AR
@@ -23654,7 +23654,7 @@ asn,handle,description,country-code
 26198,QUEBE-104-26198,PMENN5,CA
 26199,NKCHA,North Kansas City Hospital Auxiliary,US
 26200,PSAM-ASN,P. Schoenfeld Asset Management LLC,US
-26201,ABOUT-COM,ABOUT INC.,US
+26201,ABOUT-COM,People Inc. Group,US
 26202,PLANET-FIBER-VA,Planet Networks,US
 26203,ALLEGHENYINTEL-ALT,Breezeline,US
 26204,ASN-CXA-RI-26204-CBS,Cox Communications LLC,US
@@ -27139,7 +27139,7 @@ asn,handle,description,country-code
 30186,CLOUD-SYNCINC,Cloud Sync Inc,US
 30187,BROWARD-COUNTY-COMMISION,Broward County,US
 30188,TELEVERGENCE,Televergence Solutions Inc.,US
-30190,SAIA-ASN,Saia Motor Freight Line,US
+30190,CHESAPEAKE-CONNECTS,Chesapeake Connects,US
 30191,ALLUVION-GLEC,Alluvion Communications,US
 30192,HUME,Hume Lake Christian Camps,US
 30193,LAUSD-AS,Los Angeles Unified School District,US
@@ -38392,7 +38392,7 @@ asn,handle,description,country-code
 43249,JOUVE,LUMINESS SAS,FR
 43251,SURFCONTROL-READING,Forcepoint Overseas Limited,GB
 43252,DECIX-HH-AS,DE-CIX Management GmbH,DE
-43253,CBT-AS,Cebit MAriusz Marton sp.J.,PL
+43253,CBT-AS,CEBIT MARIUSZ MARTON SPOLKA JAWNA,PL
 43255,FSA-UK-AS,Assured Guaranty UK Limited,GB
 43256,KIN-AS,Global Broadband Solution Inc,US
 43258,CSO,Centr Servisnogo Oblslugovuvannya Ltd,UA
@@ -39380,7 +39380,7 @@ asn,handle,description,country-code
 44438,MT-AS,Muenchen Ticket GmbH,DE
 44439,DEKSEL,Deksel Enterprises B.V.,NL
 44440,ADGAR-POSTEPU,Real Estate Solutions Sp. z o.o.,PL
-44441,POSTMT-AS,SIA PostMet,LV
+44441,POSTMT-AS,PostMet-Netzwerk GmbH,DE
 44442,TELFORDWREKINCOUNCILAS,The Borough of Telford and Wrekin Council,GB
 44443,INOVTEL,LLC Inovatsiyni Telekomunikatsii,UA
 44444,FORCEPOINT-CLOUD-AS,Forcepoint UK Limited,GB
@@ -39511,7 +39511,7 @@ asn,handle,description,country-code
 44586,ESMIS-BG,Executive Agency Electronic Communication Networks and Information Systems,BG
 44587,MEGACOM-AS,MEGACOM-IT LLC,RU
 44588,IJ-AS,Adevinta Information Services S.L.,ES
-44589,NETPULSE,DIGITAL NETWORK S.R.L.,MD
+44589,DIGITAL,DIGITAL NETWORK S.R.L.,MD
 44591,TSI-AS-ING-DIRECT,ING Bank N.V.,NL
 44592,SKYLINK,SkyLink Data Center BV,NL
 44593,REDCAYLE,Fundacion Centro de Supercomputacion de Castilla y Leon,ES
@@ -40967,7 +40967,7 @@ asn,handle,description,country-code
 46270,AS46270,ThyssenKrupp North America Inc.,US
 46271,DT-PROD,Dealertrack Inc.,US
 46272,GRIDPOINT,GridPoint Inc.,US
-46273,APOG-ALBANY,Boldyn Networks Higher Ed LLC,US
+46273,BOLD-OAKWOOD-U,Boldyn Networks Higher Ed LLC,US
 46274,UPHS,Penn Medicine,US
 46275,ACU,AcuCall,US
 46276,SMARTERBROADBAND,SmarterBroadband,US
@@ -44828,7 +44828,7 @@ asn,handle,description,country-code
 50458,ALLGEIERMS-AS,Nagarro ES GmbH,DE
 50459,INFORMSERVICE-AS,Private enterprise InformService,UA
 50460,IBTO,Iranian Blood Transfusion Organization (IBTO),IR
-50461,CITYTELECOM,City Telecom LTD,GB
+50461,CITYTELECOM-LTD,City Telecom LTD,GB
 50462,WUM-AS,Wolff & Mueller Holding GmbH & Co KG,DE
 50463,TRIPLEC-ASN,Triple C Cloud Computing Ltd.,IL
 50464,CBM-AS,Credit bank of Moscow PJSC,RU
@@ -50162,7 +50162,7 @@ asn,handle,description,country-code
 56332,RMC,NETPLANET GmbH,AT
 56333,MEPHI-AS,FEDERAL STATE AUTONOMOUS EDUCATIONAL INSTITUTION OF HIGHER EDUCATION NATIONAL RESEARCH NUCLEAR UNIVERSITY MEPHI,RU
 56334,MANPOWER-AS,ManpowerGroup AS,NO
-56335,NOCSULT,Nocsult Ltd,GB
+56335,NOCSULT,Rocket Fibre Ltd,GB
 56336,VKN,JSC NII Vektor,RU
 56337,WAVENET,Wave Net LLC,LB
 56339,BOCAL,Ionis Group - Ionis Schools of Technology and Management SAS,FR
@@ -57051,7 +57051,7 @@ asn,handle,description,country-code
 63994,OPNODES,OPNODES,XX
 63996,MNL-AS-AP,Mazeda Networks Limited,BD
 63997,TSUKAERUNET,JMF Investment & Technology PTY LTD,JP
-63998,KMTCL-MM,Kinetic Myanmar Technology Co. ltd,MM
+63998,KMTCL-MM,Kinetic Myanmar Technology Co. Ltd,MM
 63999,CLOUD-CN,Aiyun Technology Co. Ltd,CN
 64000,ATOS-AS-AP,ATOS (AUSTRALIA) PTY LTD,AU
 64002,WITHTEL-AS-AP,withtel,AU
@@ -58993,6 +58993,7 @@ asn,handle,description,country-code
 132682,ARU-AS-AP,Australian Rugby Union Limited,AU
 132683,STYLEOFGLOBAL-AS-AP,Style Of Global,PK
 132684,ALO-AS-AP,Alo Communications limited,BD
+132685,IDNIC-ASSYAFFA-ID,PT Assyaffa Digital Media,ID
 132686,ACS-AS-AP,Amara Communications,MM
 132687,MERCURYNZ-AS-AP,Mercury NZ Limited,NZ
 132688,UM-AS-AP,University of Malaya,MY
@@ -60080,6 +60081,7 @@ asn,handle,description,country-code
 133780,QMC-AS-AP,Quantum Mesh Co. Ltd.,JP
 133781,SYNERGYWHOLESALE-AP,SYNERGY WHOLESALE PTY LTD,AU
 133782,ELSEVIER-ASIAPACIFIC-AS-AP,Elsevier Ltd,GB
+133783,IDNIC-BIGINOVASI-ID,PT Berjaya Inovasi Generasi,ID
 133784,HPN-AS-AP,Hi-Powered Networking Pty Ltd,AU
 133785,KNZL-AS-AP,KeepItSafe New Zealand Limited,NZ
 133786,BUROSERV-AS-AP,Buroserv Australia Pty Ltd,AU
@@ -65914,6 +65916,7 @@ asn,handle,description,country-code
 139657,UNINET-AS-UTCC,Office of Info.Tech. Admin. for Educational Development,TH
 139658,U9-MM,Nine Communications Company Limited,MM
 139659,LUCID-AS-AP,LUCIDACLOUD LIMITED,HK
+139660,IDNIC-SJNET-ID,PT Samudra Jaya Network,ID
 139661,TTPL-AS-AP,Toll Transport Pty Ltd.,AU
 139662,MONASHHEALTH-AS-AP,Monash Health,AU
 139663,SECURITON-MDC-AS-AP,Securiton Technologies,AU
@@ -67277,6 +67280,7 @@ asn,handle,description,country-code
 141025,CT-LIAONING-SHENYANG-MAN,China Telecom,CN
 141026,ADN-AS-AP,A Dot Net,BD
 141027,CNOOC-AS-AP,China National Offshore Oil Corporation (CNOOC),CN
+141028,PILARNETINC-AS-AP,PILAR NET INC.,PH
 141029,UNSL-AS-AP,United Network Solutions Limited,HK
 141030,CIRCLENETWORK-AS-AP,CIRCLE NETWORK,BD
 141031,CONNECT-AS-AP,Connect Communication,PK
@@ -68247,7 +68251,7 @@ asn,handle,description,country-code
 141998,CHINANET-LANZHOU-IDC,China Telecom,CN
 141999,RAFATECHSYSTEMSDNBHD-AS-AP,Rafatech System Sdn Bhd,MY
 142000,BSPL-AS-AP,BELLACOM (SMC-PRIVATE) LIMITED,PK
-142001,COMJAGAT1-AS-AP,Comjagat Technologies,BD
+142001,FGL-AS-BD,Fiber@Home Global Limited,BD
 142002,SCLOUDPTELTD-AS,Scloud Pte Ltd,SG
 142003,NETWAY1-AS-AP,Netway,BD
 142004,DGOFP-AS-AP,Directorate General of Family Planning,BD
@@ -81374,6 +81378,7 @@ asn,handle,description,country-code
 155210,JAYP,UNIQUE INTERNET SERVICE PROVIDER,IN
 155211,ENTERPRISE2-AS-AP,Enterprise Secured Wireless,BD
 155212,HOSTGRIT-AS-AP,HostGrit,BD
+155213,IGNSL-AS-AP,IO Global Net Services Limited,HK
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -92590,7 +92595,7 @@ asn,handle,description,country-code
 208065,LEICA-AS,Leica Geosystems AG,CH
 208066,KSIEZYC,Aves Sp. z o.o.,PL
 208067,GLUHIV-500-AS,TRC Gluhiv-500 Ltd.,UA
-208068,IELEVEN,Ludwig Moritz Hodiamont,DE
+208068,WINDPOTT,Ludwig Moritz Hodiamont,DE
 208069,ATAXYA,Cecile Morange,FR
 208070,TILYTEL,TILYTEL Business S.L.,ES
 208071,INJAZAT-AS,Injazat Technologies LTD,PS
@@ -100132,7 +100137,7 @@ asn,handle,description,country-code
 215702,REDAM-ASN,REDAM SIA,LV
 215703,FREAKHOSTING,FREAKHOSTING LTD,GB
 215704,NGN-CZ,NGN CZ s.r.o.,CZ
-215705,MRIYA-LCC,Maria Sergienko,RU
+215705,MRIYA-LCC,Nikita Sergienko,RU
 215706,ASN-WIRITALY,WIRITALY SRLS,IT
 215707,IHOSTAL,Thimaq Strati trading as iHost.al,AL
 215708,MOBINIDC,Mobin Arvand Infrastructure Company LTD,IR
@@ -100889,6 +100894,17 @@ asn,handle,description,country-code
 216473,NET-HOST,Bashinskii Vadim Ruslanovich,KZ
 216474,AS-SERVERMANAGEMENTPANEL,Moritz Mantel trading as Nerdscave,DE
 216475,NKTELECOM,NKtelecom INC,US
+217782,CLOUDBT,CloudBT Telekomunikasyon Anonim Sirketi,TR
+217783,SPH-NSK,SPRINTHOST LLC,RU
+217784,AXXEL,AXXEL NETWORK LLC,US
+217785,HOPSET-AS,HOPSET LTD,GB
+217786,FLYVPS,Kokunov Evgeny Andreevich,RU
+217787,REALJOY-MNT,HONG KONG REAL JOY TECHNOLOGY LIMITED,HK
+217788,INONET,Mariusz Mazurkiewicz trading as INONET,PL
+217789,ZETA17-AS,Timo Schusser,DE
+217790,KLOS,Christian Klos,DE
+217791,DE-CCCIX,openfactory nordic oy trading as Institute for Pyrotechnical Cleaning,FI
+217792,VIANORIS-AS,Vianoris B.V.,NL
 217793,NVS4-AS,Noginsky Vitaly Sergeyevich,RU
 217794,NEUTRALITY-AE-AS,Neutrality One Tech FZE,AE
 217795,LUDEON,Matei-Virgil Gigore-Toda,RO
@@ -102339,7 +102355,7 @@ asn,handle,description,country-code
 219241,BENSKU-NET,Aaro Benjami Luolajan-Mikkola,FI
 219242,XHH-NETWORKS,Hui Wang,AU
 219243,SPUZE,SPUZE LLC,US
-219244,SUNDYSYSTEMS,Andrii Malynovskyi,UA
+219244,SUNDYSYSTEMS,Sundy Systems LLC,AM
 219245,DECENTRALIA-ASN,DECENTRALIA LIMITED,GB
 219246,AVENTO-RO-AS,Avento Mt Limited,MT
 219247,MBRTEKNOLOJI-AS,MBR TEKNOLOJI ANONIM SIRKETI,TR
@@ -106972,7 +106988,7 @@ asn,handle,description,country-code
 267238,CONNECTIONS-X-SERV,Connections X Serv e Sist de Info LTDA EPP,BR
 267239,NUVIO-SERVICOS-EM,Nuvio Serviços em Tecnologia da Informação LTDA,BR
 267241,AI-BRAZIL-TECHNOLOGIES,GMAES TELECOM LTDA EM RECUPERACAO JUDICIAL,BR
-267242,AMAZONIA-TELECOMUNICACOES,AMAZONIA TELECOMUNICACOES LTDA,BR
+267242,AMAZONIA-TELECOMUNICACOES,AMAZONIA TELECOMUNICACOES S.A,BR
 267243,NET-10,NET 10 LTDA ME,BR
 267244,TRAVEL-IT-DESENVOLVIMENTO,Travel IT Desenvolvimento e Software Ltda.,BR
 267245,NETFACIL-TELECOM,NETFACIL TELECOM,BR
@@ -114216,6 +114232,8 @@ asn,handle,description,country-code
 275141,CORPORACION-QUANTUM-LINK-CA,CORPORACION QUANTUM LINK C.A.,VE
 275142,INVERSIONES-BRUS-MALIS,INVERSIONES BRUS MALIS LIMITADA,CR
 275143,MUTUAL-PARA-EL,MUTUAL PARA EL PERSONAL MUNICIPAL DE CARCARAÑA Y ADHERENTES,AR
+275144,NUETEL,NUETEL S.R.L.,AR
+275145,INTERTEL-SATELITAL,INTERTEL SATELITAL SAS,CO
 275293,FR-INFORMATICA,FR INFORMATICA LTDA,BR
 275294,NOBRE-SCM,NOBRE SCM LTDA,BR
 275295,RONALDO-CEZAR-FACCIO,Ronaldo Cezar Faccio,BR
@@ -114274,6 +114292,9 @@ asn,handle,description,country-code
 275348,NETCOMFIBRA-PROVEDOR-INTERNET,NETCOMFIBRA PROVEDOR DE INTERNET LTDA,BR
 275349,WII-FIBRA,WII FIBRA LTDA,BR
 275350,ARMAZEM-MATEUS,Armazem Mateus Ltda,BR
+275351,DOUGLAS-SARAIVA-SILVA,Douglas Saraiva da Silva,BR
+275352,BIANCHI-PROVEDORES-INFORMATICA,Bianchi Provedores e Informática Unipessoal LTDA,BR
+275353,GRUPO-SAT,Grupo Sat,BR
 275549,JUAN-CARLOS-CARDENAS-CEBALLOS,JUAN CARLOS CARDENAS CEBALLOS,MX
 275550,CABLENET-SAN-LUIS-POTOSI,CABLENET DE SAN LUIS POTOSI,MX
 275552,JOSE-NEZAHUALCOYOTL-CASTANEDA,JOSE NEZAHUALCOYOTL CASTAÑEDA MORAN,MX
@@ -114293,6 +114314,9 @@ asn,handle,description,country-code
 275568,SINET-SIERRA-NEGRA,SINET SIERRA NEGRA TELECOMUNICACIONES,MX
 275569,OSCAR-PINEDA-NAH,OSCAR PINEDA NAH,MX
 275570,EZEQUIEL-ADRIAN-NAVARRO-RUIZ,EZEQUIEL ADRIAN NAVARRO RUIZ,MX
+275571,INTELINET-ENLACES,INTELINET ENLACES,MX
+275575,CLEAR-SIGNAL,CLEAR SIGNAL,MX
+275576,MUCIVAGA-REDES-ENLACES,MUCIVAGA REDES Y ENLACES,MX
 275613,QUEIROZ-FREITAS-COMERCIO,QUEIROZ & FREITAS COMERCIO E SERVIÇOS LTDA,BR
 275614,ALTA-AMERICA-LATINA,ALTA - América Latina Telecomunicações Avançadas,BR
 275615,R-ABREU-MACHADO,R de Abreu Machado,BR
@@ -116545,6 +116569,8 @@ asn,handle,description,country-code
 329861,ENDPOINT-ENGINEERING-SYSTEMS-LIMITED,ENDPOINT ENGINEERING SYSTEMS LIMITED,KE
 329862,GUINE-BISSAU-IXP-MGMT,Guiné-Bissau Internet Exchange Point,GW
 329863,KWOTE-VENTURES,Kwote Ventures Limited,KE
+329864,LINKA-TECHNOLOGY-CC,Linka Technology cc,ZA
+329865,MPS-TECHNOLOGIES-LIMITED,MPS Technologies Limited,NG
 393216,UCC-EDU-AS,UCNJ Union College of Union County NJ,US
 393217,ASN4-TELUS,TELUS Communications Inc.,CA
 393218,ORACLE-OC39,Oracle Corporation,US
@@ -117040,7 +117066,7 @@ asn,handle,description,country-code
 393712,DMA-FWA-DC,DMA,US
 393713,ALL-POINTS-BROADBAND-5,All Points Broadband,US
 393714,ASN-SDMCU,San Diego Metropolitan Credit Union,US
-393715,STARLIGHT,Starlight Systems LLC,US
+393715,TELCOM-TELECOM,Telcom LLC,US
 393716,INTRADA-AS000,Intrada Technologies Inc,US
 393717,PUPPET,Puppet Inc.,US
 393718,ABILITY-ASN,Ability Network Inc.,US
@@ -117653,7 +117679,7 @@ asn,handle,description,country-code
 394329,UT-COURTS,STATE OF UTAH COURTS,US
 394330,GIGFIRE,LTD Broadband LLC,US
 394331,NSX,NDIT Solutions,US
-394332,ALDOGROUPINC,Aldo Group Inc,CA
+394332,INTERCONNECTION,Interconnection.net,US
 394333,TRANSATEL-US,TRANSATEL,US
 394334,NETLINKVOICE-JAN1,Netlink Voice,US
 394335,ASN-SEL-294,Surge Enterprises LLC,US
@@ -117850,7 +117876,7 @@ asn,handle,description,country-code
 394526,ADVOCAREAS1,AdvoCare International L.P.,US
 394527,ASN-BELL,Bell Bank,US
 394528,TRUWEST-CREDIT-UNION,Truwest Credit Union,US
-394529,DFH1,Designs for Health Inc,US
+394529,REY2-ARIN,The Reynolds and Reynolds Company,US
 394530,HAMMERFIBER,Hammer Fiber,US
 394531,JES-PRI-ASN,Jail Education Solutions Inc.,US
 394532,DARTS,TECPRESSO INC.,US
@@ -117864,7 +117890,7 @@ asn,handle,description,country-code
 394540,NETJETS,NETJETS INC,US
 394541,PVN-STW,Professional Value Internet Services Inc.,US
 394542,MS-FIBER,MS Fiber LLC,US
-394543,ITC-CHI,Independence Tube Corporation,US
+394543,K2-SPACE-US-01,K2 Space Corporation,US
 394544,PROD2,Stratos Global Services LLC,US
 394545,WRIKE-AS,Wrike Inc.,US
 394546,BLUESTEM-GROUP-MN,BLST Holding Company LLC,US
@@ -118866,7 +118892,7 @@ asn,handle,description,country-code
 395551,CARHA-ASN,CARHARTT Inc.,US
 395552,HC-ASN,The HC Companies Inc.,US
 395553,CCI,Crain Communications Inc.,US
-395554,ADVANCETRADINGINCCHICAGO,Advance Trading Inc,US
+395554,BOLD-PROJECT-OPEN,Boldyn Networks Higher Ed LLC,US
 395555,ELEVATE,ELEVATE,US
 395556,TRI-CORP,Trident Seafoods Corporation,US
 395557,LIBERTY-MOBILE-PUERTO-RICO-INC,Liberty Mobile Puerto Rico Inc.,PR
@@ -118927,7 +118953,7 @@ asn,handle,description,country-code
 395613,ASNFPT300,Footprint Solutions,US
 395614,COL,City of Lansing,US
 395615,COF-EQX-SEA-PP,Capital One Financial Corporation,US
-395616,IIC-AS,The Insurance Institute of Canada,CA
+395616,ADEXCLOUD,ADEXCLOUD,CA
 395617,PLYMOUTH,Plymouth Poultry Company,US
 395618,QUEENS-HEALTH-SYSTEM,The Queen's Medical Center,US
 395619,THE-COLLEGE-OF-THE-FLORIDA-KEYS,The College of Florida Keys,US
@@ -119830,7 +119856,7 @@ asn,handle,description,country-code
 396526,AS396526,UNVIO LLC,US
 396527,MIT-PUBWIFI,Massachusetts Institute of Technology,US
 396528,WEBAIR-INTERNET-CHI,Webair Internet Development Company Inc.,US
-396529,CATHRIX-NET,Cathrix Network Inc.,CA
+396529,UPSCALE,UPSCALE INC.,US
 396530,DCX-GOODYEAR1,DCX Goodyear 1 LLC,US
 396531,ATIMETALS,Allegheny Technologies Incorporated,US
 396532,FI-TEK,Fi-Tek LLC,US
@@ -120283,7 +120309,7 @@ asn,handle,description,country-code
 396980,API-EGVDC-01,Absolute Performance Inc.,US
 396981,DETEQUE-ANYCAST,Deteque,US
 396982,GOOGLE-CLOUD-PLATFORM,Google LLC,US
-396983,LXROOT-07,LxRoot,US
+396983,GCEC,Grayson-Collin Electric Cooperative Inc.,US
 396984,STAGE2DATA,Stage2Data Inc.,CA
 396985,AOS-PUBLICAS-01,A. O. SMITH CORPORATION,US
 396986,BYTEDANCE,Bytedance Inc.,US
@@ -120555,7 +120581,7 @@ asn,handle,description,country-code
 397252,STL-ASN-01,Summitt Trucking LLC,US
 397253,WCCLS-AS-01,Washington County Cooperative Library Services,US
 397254,INNSBROOKCORP,Innsbrook Resort and Conference Center,US
-397255,3C-COMMUNICATIONS,3C Communications LLC,US
+397255,RANDYS,Randys Handy Company LLC,US
 397256,PCGL-18-397256,Paul Consulting Group LLC,US
 397257,CLOUD9-VOIPNETWORKS-01,VoIP Networks,US
 397258,GTRC-01,Graton Resort and Casino,US
@@ -121272,7 +121298,7 @@ asn,handle,description,country-code
 397971,MISD-28-ASN-01,Midlothian Independent School District,US
 397972,CTF-BM-LTD,Baha Mar,BS
 397973,CDS-GLOBAL-01,CDS GLOBAL INC.,US
-397974,CITY-OF-WEST-JORDAN,CITY OF WEST JORDAN,US
+397974,NINJA-BGP,NinjaOne LLC,US
 397975,BRITEFISH-01,Realnets,US
 397976,CA-1546-ASN-1,Central Access Inc.,US
 397977,ANA-218-LB,American Nurses Association Inc,US
@@ -121380,7 +121406,7 @@ asn,handle,description,country-code
 398079,EMINENT,Eminent Inc,US
 398080,TELEVISION-CITY-STUDIOS-LLC,Television City Studios LLC,US
 398081,AS-GIGAPOP,GigaPop Internet Services LLC,US
-398082,KAB14,FiberFlash,US
+398082,SUNSETD,Sunset Dynamics,US
 398083,YALE-AS,Yale University,US
 398084,AS-NETWORK228-536,Network 228 LLC,US
 398085,IHA-01,Trinity Health IHA Medical Group,US
@@ -122554,7 +122580,7 @@ asn,handle,description,country-code
 399262,WESTGATE-DATA-CENTER,Westgate Computers Data Center LLC,US
 399263,RISE-CONNECT-01,Rise Commercial District,US
 399264,AS-DATACOM-CA,DataCom Network Services Inc.,CA
-399265,AMSTERDAM-DC,Red Hat LLC,US
+399265,REDHAT-5,Red Hat LLC,US
 399266,PONENET,Z Plus LLC,US
 399267,SAINTEANNE,Universite Sainte-Anne,CA
 399268,CVT,Coosa Valley Technologies Inc,US
@@ -124063,7 +124089,7 @@ asn,handle,description,country-code
 400789,STREAMLINE,Streamline,US
 400790,CHIA,Chia Network Inc.,US
 400791,EL-CAMINO-HEALTH-01,El Camino Health,US
-400792,RESEAUXFERTILES,Blink Connect Solutions,CA
+400792,RESEAUXFERTILES,Reseaux Fertiles,CA
 400793,AS-APEXLOOP,Apex Loop LLC,US
 400794,PERAMIX-001,Peramix Inc,US
 400795,ROOT-HQ,ROOT INC.,US
@@ -124794,7 +124820,7 @@ asn,handle,description,country-code
 401534,GATEL-AS,GATEL NETWORK SOLUTION LLC,US
 401535,BANK-OF-HOPE,Bank of Hope,US
 401536,KTEL-AS,Ktel telecom LLC,US
-401537,POPPY-CORP,Poppy Inc,US
+401537,DENALI-NETWORKS,Poppy Inc,US
 401538,NOVA86,Nova86,US
 401539,KLUST-US-DE1,Corvex Inc.,US
 401540,BUSINESS-BROADBAND-LLC,BUSINESS BROADBAND LLC,US

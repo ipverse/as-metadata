@@ -14,6 +14,7 @@ Perfect for offline lookups, network analysis, threat intelligence, or any proje
 
 ## Update notes
 
+- **2026-12-19**: Added `metadata.geofeeds`: the geofeed URLs ([RFC 8805](https://www.rfc-editor.org/rfc/rfc8805)) an AS's holder publishes in WHOIS. Adding the field does not change `lastModified`.
 - **2026-11-30**: `stats.ipv6.totalAddresses` is now `null`: the IPv6 address count does not fit a 64-bit integer and was capped for every AS. Compute it from the per-AS prefix list in [as-ip-blocks](https://github.com/ipverse/as-ip-blocks) (`as/<asn>/ipv6-aggregated.txt`) if needed.
 - **2026-03-04**: Added `metadata.lastModified` and `stats.prefixesLastModified` change-tracking timestamps; all timestamp fields now use date-only format (`yyyy-MM-dd`) to reduce file size
 - **2026-02-08**: Added `category` (e.g. `isp`, `hosting`, `government_admin`) and `networkRole` (e.g. `tier1_transit`, `stub`) fields to AS metadata
@@ -26,7 +27,7 @@ Perfect for offline lookups, network analysis, threat intelligence, or any proje
 
 ## Available formats
 
-JSON (~55-60 MB) and CSV (~6 MB)
+JSON (~70 MB) and CSV (~6 MB)
 
 **JSON format:**
 ```json
@@ -42,6 +43,7 @@ JSON (~55-60 MB) and CSV (~6 MB)
       "category": "business",
       "networkRole": "stub",
       "registered": "1997-03-14",
+      "geofeeds": ["https://geofeed.example.net/geofeed.csv"],
       "lastModified": "2026-03-01"
     },
     "stats": {
@@ -80,6 +82,7 @@ JSON (~55-60 MB) and CSV (~6 MB)
       "category": null,
       "networkRole": null,
       "registered": "1997-03-14",
+      "geofeeds": null,
       "lastModified": null
     },
     "stats": null,
@@ -128,7 +131,8 @@ asn,handle,description,country-code
 | `metadata.category` | AS classification; `null` if unclassified (see [AS category and network role](#as-category-and-network-role)) |
 | `metadata.networkRole` | Network role; `null` if unknown (see [AS category and network role](#as-category-and-network-role)) |
 | `metadata.registered` | RIR registration date (`yyyy-MM-dd`); `null` for inferred ASNs |
-| `metadata.lastModified` | Date (`yyyy-MM-dd`) when any metadata field last changed (includes RIR data, category, network role, etc.); `null` if never announced |
+| `metadata.geofeeds` | List of geofeed URLs named by the AS's holder, in the AS's WHOIS record or on address space of the same organization; only feeds fetched within the last 7 days; `null` if none or if the AS announces no prefixes. The location data in a geofeed is self-declared by the operator and not verified |
+| `metadata.lastModified` | Date (`yyyy-MM-dd`) when any metadata field last changed (includes RIR data, category, network role, geofeeds, etc.); an AS stopping or resuming to announce does not count as a geofeeds change; `null` if never announced |
 | `stats` | Prefix and connectivity statistics; `null` for ASNs without route collector data |
 | `stats.ipv4.prefixes` | Number of IPv4 prefixes announced |
 | `stats.ipv4.prefixesAggregated` | Number of IPv4 prefixes after aggregation |

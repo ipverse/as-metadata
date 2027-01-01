@@ -4350,7 +4350,7 @@ asn,handle,description,country-code
 4578,NETCENTER,Network Center Inc.,US
 4579,GUIDEWIRE2,Guidewire Software Inc.,US
 4580,CORSAIR,Net Daemons Associates Inc.,US
-4581,SOCKET,Socket Holdings Corporation,US
+4581,SOCKET,Socket Holdings LLC,US
 4582,REALLINK,RealLink Inc.,US
 4583,THOMSON-REUTERS,West Publishing Corporation,US
 4584,PTI-NET,PTI Holdings Inc.,US
@@ -9052,7 +9052,7 @@ asn,handle,description,country-code
 9830,SWIFTONLINE-AS-AP,SWIFT ONLINE BORDER AS,IN
 9831,UNIGATE-AS-AP,Unigate Telecom Inc.,TW
 9832,ISN-AS-AP,Information Services Network Limited,BD
-9833,HAWKNET-AS-AP,HawkNet Labs Pty Ltd,AU
+9833,DATAPORTLABS-AS-AP,Dataport Labs,AU
 9834,TRADEME-AS-NZ,Trade Me Limited,NZ
 9835,GITS-TH-AS-AP,National Electronics and Computer Technology Center,TH
 9836,HPCLMUMBAI-IN-AS-AP,Hindustan Petroleum Corporation Limited,IN
@@ -11752,7 +11752,7 @@ asn,handle,description,country-code
 12729,HSBC-TR-BANK-INTERNET,HSBC BANK ANONIM SIRKETI,TR
 12730,INECO-AS,PJSC Rostelecom,RU
 12731,IPHH,IPHH Internet Port Hamburg GmbH,DE
-12732,GUTCON-NET,GutCon GmbH,DE
+12732,GUTCON-NET,Gutcon GmbH,DE
 12734,FIAT-AS1,Stellantis Auto SAS,FR
 12735,ASTURKNET,TurkNet Iletisim Hizmetleri A.S.,TR
 12736,IAA-AS,Israel Airports Authority,IL
@@ -15061,7 +15061,7 @@ asn,handle,description,country-code
 16648,PCSIA-NET,Professional Computer Solutions Inc.,US
 16649,IUPR-AS,Interamerican University of Puerto Rico,PR
 16650,TORRID,Torrid LLC,US
-16651,SOCKET-2,Socket Holdings Corporation,US
+16651,SOCKET-2,Socket Holdings LLC,US
 16652,RISEUP,Riseup Networks,US
 16653,CVENT,Cvent Inc.,US
 16654,VERO-NETWORKS-AS16654,Vero Broadband,US
@@ -23650,7 +23650,7 @@ asn,handle,description,country-code
 26194,123COMVE-CA,123.com.ve C.A.,VE
 26195,CYBERRI,Cyberri Technologies Inc.,CA
 26196,NNMT,NNMT,US
-26197,HIGHJUMPSOFTWARE,Korber Supply Chain US Inc.,US
+26197,HIGHJUMPSOFTWARE,Infios US Inc,US
 26198,QUEBE-104-26198,PMENN5,CA
 26199,NKCHA,North Kansas City Hospital Auxiliary,US
 26200,PSAM-ASN,P. Schoenfeld Asset Management LLC,US
@@ -32976,7 +32976,7 @@ asn,handle,description,country-code
 36921,DOPC-AS-NGN,DIRECT ON PC LTD,NG
 36922,UBA-AS,United Bank for Africa,NG
 36923,SWIFTNG-ASN,SWIFT NETWORKS LIMITED,NG
-36924,CANAL-TELECOM-COTE-DIVOIRE,GVA Cote d'Ivoire SAS,CI
+36924,CANAL-TELECOM-COTE-DIVOIRE,CANAL + TELECOM COTE D'IVOIRE,CI
 36925,ASMEDI,MEDITELECOM,MA
 36926,CKL1-ASN,Airtel Networks Kenya Limited,KE
 36927,LINKSERVE,ASN for Linkserve,XX
@@ -43173,7 +43173,7 @@ asn,handle,description,country-code
 48624,TOTCABLE-AS,Free Technologies Excom S.L.,ES
 48625,PIRIX-AS,Comfortel Ltd.,RU
 48626,QUARTO-AS,Mediasat s.c.,PL
-48628,COREISP,CoreISP Group Limited,GB
+48628,COREISP,COREISP NETWORK SERVICES LIMITED,GB
 48629,ICLIK,ICLIK SARL,LB
 48630,ERIKSEN-AS,Thomas Eriksen,NO
 48631,ODINE-AS,Odine Solutions FZ-LLC,AE
@@ -43720,7 +43720,7 @@ asn,handle,description,country-code
 49242,INTERNETUNION1,Internet Union Sp. z o.o.,PL
 49243,GHU-AS,The state institution The Main Economic Office of the Administrative Affairs Office of the President of the Republic of Belarus,BY
 49244,SCANCOM,Scancom s.r.o.,CZ
-49245,SIIX,Cinzia Tocci trading as Lumanex Srl,IT
+49245,SIIX,Lumanex Srl,IT
 49246,GUM-AS,JSC TRADING HOUSE GUM,RU
 49247,ESFRS,East Sussex Fire Authority,GB
 49248,ULSA-AS,Ministry of Higher Education and Scientific Research,PS
@@ -44177,7 +44177,7 @@ asn,handle,description,country-code
 49743,FINEMEDIA-WROCLAW,FINEMEDIA SPOLKA JAWNA WOJCIECH WRONA GRZEGORZ KALUZA,PL
 49744,INTUIT-UK,Intuit Ltd.,GB
 49745,WUSEL-AS,Kai Siering,DE
-49746,DIGI,DIGITAL EURONETWORK SRL,RO
+49746,DIGI,TELEPATH SRL,RO
 49747,QHOST-AS,QHost LLC,UA
 49748,FOPBASIROV-AS,NEXUS DELTA LLC,UA
 49749,VMS-AS,VostokMediaSvyaz Ltd.,RU
@@ -45172,7 +45172,7 @@ asn,handle,description,country-code
 50835,EANCENTERTELECOM,EANCENTER TELECOM LLC,US
 50837,CLOUDSIGMA-AS,CLOUDSIGMA AG,CH
 50838,MASTRONARDI,Sandro Mastronardi,BE
-50839,NETLAYER,Cinzia Tocci trading as Lumanex Srl,IT
+50839,NETLAYER,Lumanex Srl,IT
 50840,AS-HITME,Marek Bajerski trading as HITME.PL,PL
 50841,ARTNET-POMIX,Artnet Sp. z o.o.,PL
 50842,SERVERFORGE,ServerForge LLC,US
@@ -50912,7 +50912,7 @@ asn,handle,description,country-code
 57157,BI-AS,bi. SAS,FR
 57158,ASMELVI,ISP Alliance a.s.,CZ
 57159,EVERNEURO-AS,EVER Neuro Pharma GmbH,AT
-57160,GOLOVIN-AS,Golovin Vadim Victorovich,UA
+57160,GOLOVIN-AS,Golovin Vadim Victorovich,RU
 57161,FTSOC,Netcalibre Ltd,GB
 57162,ARDSHINBANK,Ardshinbank OJSC,AM
 57163,ZAYEDUNIVERSITY,Zayed University,AE
@@ -51724,7 +51724,7 @@ asn,handle,description,country-code
 58043,MEDICAROM,MEDICAROM GROUP SRL,RO
 58044,ASFREEZONA,free-zona s.r.o.,SK
 58045,SPORTS-AS,Sportivnye Novosti LLC,RU
-58046,HKOM-AS,The Ministry of Digital Transformation,SI
+58046,HKOM-AS,Ministry of the Interior and Public Administration,SI
 58048,BEZHECK-AS,Bezheckaya Internet Company ltd.,RU
 58049,ERINIX,Erinix Sarl,LU
 58050,AZIMUTTELECOM,Azimut-Telecom LLC,RU
@@ -55373,7 +55373,7 @@ asn,handle,description,country-code
 62245,EQUINIX-SVC-ASN,Equinix (Netherlands) B.V.,NL
 62246,WJY-AS,WJY Limited,GB
 62247,BTK-AS,BTC Ltd.,RU
-62248,MODIRUM,MODIRUM MDPAY OU,EE
+62248,MODIRUM,Entersekt OU,EE
 62249,NR-UK-AS,Network Rail Infrastructure Limited,GB
 62250,ATINET,SINA ATINET Company (Ltd),IR
 62251,IPV6-TUNNELBROKER2-ASN,IP MARKET - FZCO,AE
@@ -79531,7 +79531,7 @@ asn,handle,description,country-code
 153343,NETLINKBD-AS-AP,Netlink BD,BD
 153344,NETFUTURE-AS-AP,NETFUTURE TECHNOLOGY LLC,US
 153345,EZZY-AS-AP,Ezzy Automations Limited,BD
-153346,HAWKNET-AS-AP,HawkNet Labs Pty Ltd,AU
+153346,DATAPORTLABS-AS-AP,Dataport Labs,AU
 153347,LCTLAOS-AS-AP,Lao Communication Technology Sole Co. Ltd,LA
 153348,MONDOZE-AS-AP,Mondoze Data Centre,MY
 153349,TMCPVTLTD-AS-AP,TALLYMARKS CONSULTING (PRIVATE) LIMITED,PK
@@ -81407,6 +81407,7 @@ asn,handle,description,country-code
 155228,CGFINCO-AS-AP,CG Finco Limited,NP
 155229,FLIXLINK-AS-AP,FLIXLINK TELECOMMUNICATIONS,AU
 155230,IDNIC-JOSHOME-ID,PT Sinar Sinergi Solusindo,ID
+155231,M258HKLIMITED-AS-AP,258HK LIMITED,HK
 155232,IDNIC-MGI-ID,PT Microtik General Icon,ID
 155233,BINHANH-NET-VN,Binh Anh Electronic Technology Development Co. Ltd.,VN
 155234,THANGLONG-VN,Thang Long University,VN
@@ -81415,8 +81416,11 @@ asn,handle,description,country-code
 155237,DNPLIND,DEVIT NETWORKS PRIVATE LIMITED,IN
 155238,IHPL-AS-AP,Inservers Host Private Limited,IN
 155239,IDNIC-SLN-ID,PT Sakti Lintas Nusantara,ID
+155240,IDNIC-SHAN-ID,PT Shan Vistara Samasta,ID
 155241,NEONONLINE-AS-AP,Neon Online,BD
 155242,TAWHIDBDHOST-AS-AP,TAWHID BD HOST,BD
+155243,NCPL-AS-AP,Nepalwave Communication Private Limited,NP
+155244,IDNIC-PUSKOMLEKAD-ID,Pusat Komunikasi Dan Elektronika TNI Angkatan Darat,ID
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -81805,7 +81809,7 @@ asn,handle,description,country-code
 197180,BALANCE-AS,JSC BALANCE,RU
 197181,NETICO-AS,NETICO S.C.,PL
 197182,KORE,Collingwood Limited,GG
-197183,OCCENTUS,NXN DATA CENTER SERVICES IBERIA SL,ES
+197183,OCCENTUS,NxN Data Center Services Iberia SL,ES
 197184,ORBITAL-AS,Orbital Ltd,BG
 197185,ASTLAN,LLC T-Lan,RU
 197186,PRESTIZ-SC-POLAND,Prestiz Net Sp. z o.o.,PL
@@ -85804,7 +85808,7 @@ asn,handle,description,country-code
 201201,DATALOGISTICS,UAB Delska Lithuania,LT
 201202,ANEGIS,Anegis Sp. z o.o.,PL
 201203,LEOSCHABEL,Leopold Schabel,DE
-201204,RBS-K,LLC Runet Business Systems,RU
+201204,RBS-RSV,LLC Runet Business Systems,RU
 201205,ASN-FLUVIUS-SP,Fluvius System Operator CV,BE
 201206,LINEVAST,Droptop GmbH,DE
 201207,INT-GTB,Getechbrothers MB,LT
@@ -89890,7 +89894,7 @@ asn,handle,description,country-code
 205302,PLASSER-NET,Plasser und Theurer Export von Bahnbaumaschinen Gesellschaft m.b.H.,AT
 205303,SOLAREDGE-ASN2,SOLAREDGE TECHNOLOGIES LTD.,IL
 205304,BAD-PAYER-SHAME-ON-YOU,Jeremy Jourdan,FR
-205305,PANDEM-NETWORK,Gabriel Peron,FR
+205305,PANDEM-NETWORK,PANDEM NETWORK,FR
 205306,ADVSCHEMA,ADVANCED SCHEMA SAS,FR
 205307,PM-FACTORY,PM Factory BV,NL
 205308,ITI-NEOVISION,ITI NEOVISION SPOLKA AKCYJNA,PL
@@ -96791,7 +96795,7 @@ asn,handle,description,country-code
 212268,NP-NOBINS-AS,Nobins Pvt Ltd,NP
 212269,AS-AYTELEKOM,AY TELEKOM BILGI TEKNOLOJILERI LIMITED SIRKETI,TR
 212270,CHARLESDECOUX-AS,Charles Decoux,FR
-212271,C1V,Cinzia Tocci trading as Lumanex Srl,IT
+212271,C1V,Lumanex Srl,IT
 212272,VTK-SPB,OOO VTC-MOBILE,RU
 212273,YLP,Yanino Logistics Park LLC,RU
 212274,ELTRAKSA-AS,IEltrak S.A.,GR
@@ -98473,7 +98477,7 @@ asn,handle,description,country-code
 213964,INTERMAXES,INTERMAX TECHNOLOGY S.L.,ES
 213965,ZNDZND,zendzend B.V.,BE
 213966,ADRESEAU,ADReseau SAS,FR
-213967,LUMANEX,LUMANEX SRL,IT
+213967,LUMANEX,Lumanex Srl,IT
 213968,NETWERKPLEK,Netwerkplek B.V.,NL
 213969,SAMANTECH,Rayanesh Pardis Saman PJSC,IR
 213970,FIMAP,FIMAP SPA,IT
@@ -99432,7 +99436,7 @@ asn,handle,description,country-code
 214943,RAILNET,Railnet LLC,US
 214944,SECOPS,Secops SRL,MD
 214945,MZVCR,Ministerstvo zahranicnich veci Ceske Republiky,CZ
-214946,KIRESHKI,EMIRASLAN EMIRASLANOV,AZ
+214946,MYDILATELECOM,EMIRASLAN EMIRASLANOV,AZ
 214947,KAWEB,Kaweb Limited,GB
 214948,ARCUS,CH.STAMOULIS-TH.CHRISTODOULOPOULOS TECHNOLOGICAL LLC,GR
 214949,FAMONET,Seyed Ali Moosavi,IR
@@ -100932,8 +100936,15 @@ asn,handle,description,country-code
 216473,NET-HOST,Bashinskii Vadim Ruslanovich,KZ
 216474,AS-SERVERMANAGEMENTPANEL,Moritz Mantel trading as Nerdscave,DE
 216475,NKTELECOM,NKtelecom INC,US
+217655,DMPANEL-AS,DMPANEL LTD,GB
+217656,EVOLVINGDESK,EvolvingDesk Kft,HU
+217657,INMA,INMA Technology Limited Liability Company,YE
+217658,DOPRAX,DOPRAX APS,DK
+217659,VELCRON-AS,Damian Chlebda trading as Velcron IT Solutions,DE
+217660,LARK-MNT,Lark Company Limited,TH
+217661,NDE-AS,Nikiforova Daria Evgenevna,RU
 217662,ITESP-NET,Jonas Pokorny trading as IT & Eventservice Jonas Pokorny,DE
-217663,DE-PHILIPPBOHM-20261229,Philipp Bohm,DE
+217663,DE-PHILIPPBOHM-HOMELAB,Philipp Bohm,DE
 217664,SERVERZONE,Serverzone LLC,US
 217665,IT-FRANCESCOCAS-20261228,Francesco Castellano,IT
 217666,MEDILA-SYSTEM,MEDILA-SYSTEM EOOD,BG
@@ -101495,7 +101506,7 @@ asn,handle,description,country-code
 218222,MIGGI,Miguel da Mota,DE
 218223,MINO-AS,Mino UG (haftungsbeschraenkt),DE
 218224,NOVACART-AS,Novacart Commerce llc,US
-218225,SAT-LINESPLUS,Individual Entrepreneur Sat Lines+,KZ
+218225,SAT-LINESPLUS,Stanislav Krugliakov trading as Sat Lines+,KZ
 218226,DIGICOM-AS,digicom)) GmbH,AT
 218227,TONDI,Ameneh Tondi,IR
 218228,PBNET-AS,Andrei Rachita,RO
@@ -101511,7 +101522,7 @@ asn,handle,description,country-code
 218238,ENERTELCO-NET,ENERTELCO TELEKOM BILISIM VE INTERNET HIZMETLERI TICARET LIMITED SIRKETI,TR
 218239,ANTIDDOS-NETWORKS-AS,AntiDDoS Networks LTD,GB
 218240,TATNET,ILDAR MANZHIKOV,RU
-218241,SP9SKA,Dawid Kulas,PL
+218241,AS-DK,Dawid Kulas,PL
 218242,ZDUNEK-DEV,Adam Zdunek,PL
 218243,EPICJUMP-SYSTEMS,Dominik Andreas Jetten trading as EpicJump Systems,DE
 218244,AL-MASTERVMEURO-20261028,MasterVM Europe L.L.C,AL
@@ -123564,7 +123575,7 @@ asn,handle,description,country-code
 400053,SYNAPSE,Synapse Data Systems Inc.,US
 400054,AMS-NYC-LR4,HEWLETT PACKARD ENTERPRISE COMPANY,US
 400055,AVI-DNS-SAAS,Avago Technologies U.S. Inc.,US
-400056,WATTSNEWZLLC,WattsNewz LLC,US
+400056,RCKVM,WattsNewz LLC,US
 400057,UPSTATE-NIAGARA-COOP-2021,Upstate Niagara Cooperatives,US
 400058,HUDSON,Right Networks LLC,US
 400059,TAMELIO,Tamelio Hosting LLC,US
@@ -123936,7 +123947,7 @@ asn,handle,description,country-code
 400429,ALTHEA,Hawk Networks Inc,US
 400430,MOUNDSVIEW-ASN,Multi-Tech Systems Inc,US
 400431,EK-COMPUTER-COLOCATION,E K Computer Inc.,US
-400432,SKYPACKET,SkyPacket,US
+400432,SKYPACKET-ALLCONET,SkyPacket,US
 400433,BP-HAWKS,Bethel Park School District,US
 400434,MICROAUTONOMICS,MicroAutonomics,US
 400435,EAGLE-WIRELESS,Eagle Wireless LLC,US
@@ -125686,7 +125697,7 @@ asn,handle,description,country-code
 402196,AJAX,Ajax Networks LLC,US
 402197,RESIDENCE-FIBER-LLC,Residence Fiber,US
 402198,ROOT-CHAIN-VENTURES,Root Chain Ventures L.L.C.,US
-402199,VICTORIA-IX,VirtualDroplet,CA
+402199,VDS9,VirtualDroplet,CA
 402200,CONFLUENCE-VNXT,Confluence Technologies,US
 402201,NISHNANET,Technically Awesome LLC,US
 402202,GEOFIBER,GeoFiber Broadband and Internet Services LLC,US
@@ -126157,7 +126168,7 @@ asn,handle,description,country-code
 402667,CL-2372-AS-1,Croan LLC,US
 402668,ONE-FREE-COMPUTER-TRANSIT,One Free Computer Inc.,US
 402669,NEKTRICS,Nektrics LLC,US
-402670,STATSTAR-USA-01,ScitiX Star (US) Tech LLC,US
+402670,STATSTAR-USA-01,STAT STAR (US) Tech LLC,US
 402671,FROCEL,Frontier Ridge Outdoor Camping Equipment LLC,US
 402672,NOVUS-TPIA,Novus Entertainment Inc.,CA
 402673,ATOMROUTE-GLOBAL-AS,AtomRoute Global Network (US) LLC,US
@@ -126881,3 +126892,6 @@ asn,handle,description,country-code
 403392,IMPULSE-HOSTING,Impulse Hosting,US
 403393,IRONMOON,ironmoon LLC,US
 403394,GRIFFIN,GRIFFIN COMPANY LLC,US
+403395,NEXT-NET,NextServ LLC,US
+403396,UNCLASS-NET,Andrew Walsh Sole Proprietorship,US
+403397,HABL-SAFINA,Alaboratory LLC,US

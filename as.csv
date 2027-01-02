@@ -22597,6 +22597,7 @@ asn,handle,description,country-code
 24925,EHOUSE-AS,eHouse Holding AG,CH
 24926,HDM-AS,Heidelberger Druckmaschinen Aktiengesellschaft,DE
 24929,ITARTE,IT arte Sp. z o.o.,PL
+24933,CHRISTIAN-KAUFMANN,Christian Kaufmann,DE
 24935,ATE-AS,Eurofiber France SAS,FR
 24936,RIM2000M-AS,Plusinfo OOO,RU
 24937,UNTN,JSC Ukrtelecom,UA
@@ -44715,7 +44716,7 @@ asn,handle,description,country-code
 50333,ELEKTRON,Z.U.H. ELEKTRON s.c.,PL
 50334,GARANT,Join stock Grodno Regional Techno Commercial Centre GARANT,BY
 50335,PANDA-SECURITY-AS,PANDA SECURITY S.L.,ES
-50338,GAMERHOST,GamerHost s.r.o.,CZ
+50338,PACKETRUSH,GamerHost s.r.o.,CZ
 50339,NSPK,Joint-stock company National system of payment cards,RU
 50340,SELECTEL-MSK,JSC Selectel,RU
 50341,ALTA-SOFT-AS,Alta-Soft Ltd,RU
@@ -81421,6 +81422,9 @@ asn,handle,description,country-code
 155242,TAWHIDBDHOST-AS-AP,TAWHID BD HOST,BD
 155243,NCPL-AS-AP,Nepalwave Communication Private Limited,NP
 155244,IDNIC-PUSKOMLEKAD-ID,Pusat Komunikasi Dan Elektronika TNI Angkatan Darat,ID
+155245,PFPL-AS-AP,POL FIBERNET PVT LTD,IN
+155246,SKYLINK-AS-AP,Skylink Network and Data Solution,PH
+155247,WKL-AS-AP,WJY (Hong Kong) Limited,HK
 196608,INTERNIC2,INTERNET AG Global Network,DE
 196609,PCS,PCS Professional Communication Systems GmbH,DE
 196610,DECIX-ACADEMY,DE-CIX Management GmbH,DE
@@ -82353,7 +82357,7 @@ asn,handle,description,country-code
 197727,APPNET-AS,KPN B.V.,NL
 197728,MVI61-AS,Isaev Mikhail Vladimirovich,RU
 197729,TWENTYONE-CLOUD,Binect GmbH,DE
-197730,BWE-CAPITAL,BWE CAPITAL LIMITED,VG
+197730,WINTER-JUMP-LIMITED,BWE CAPITAL LIMITED,VG
 197731,TUXIS,The Internet Engineering Group B.V.,NL
 197732,OLLINK-AS,OLLINK SARL,FR
 197733,ATK-TELECOM,LLC ATK Telecom,RU
@@ -89467,7 +89471,7 @@ asn,handle,description,country-code
 204871,SPK-AS,Shihabudheen P K,IN
 204872,CONTRUST-SOLUTIONS,Contrust Solutions S.R.L.,MD
 204873,NET2B-ISP,Net2b sp z o.o.,PL
-204874,SAASTACK-LLC,SaaStack LLC,US
+204874,STERILE-NETWORKS,SaaStack LLC,US
 204875,ISTEC-AS,ISTEC UKRAINE LLC,UA
 204876,BGZBILISIM,BGZ BILISIM TEKNOLOJILERI LIMITED SIRKETI,TR
 204877,DE-KUPPER,Kupper IT GmbH,DE
@@ -118851,7 +118855,7 @@ asn,handle,description,country-code
 395295,WMI-AS,The Wawanesa Mutual Insurance Company,CA
 395296,MSFA,MSFA,US
 395297,RESOURCECHAIN,ResourceChain Inc.,CA
-395298,007-NETWORKS,007 Networks LLC,US
+395298,007-NET,007 Networks LLC,US
 395299,SANJOSE-COSTARICA-01,THE WESTERN UNION COMPANY,US
 395300,MADONNA-REHABILITATION-HOSPITAL,Madonna Rehabilitation Hospital,US
 395301,RESOUND-NET,Resound Networks LLC,US
@@ -120448,7 +120452,7 @@ asn,handle,description,country-code
 396905,HOMEWORKS-1,HomeWorks Connect,US
 396906,ATG-396906,Accretive Networks,US
 396907,XANTERRA,XANTERRA Inc.,US
-396908,LAURENS-TECHNOLOGIES-INTERNET-SERVICES,Laurens Technologies Internet Services,US
+396908,LAURENS-TECH,Laurens Technologies Internet Services,US
 396909,NMMCC-AS,New Mexico Mutual Casualty Company,US
 396910,AS-LCPA-14,Lee County Port Authority,US
 396911,DPLO-411SSFLT,Diplomat Pharmacy Inc,US
@@ -124518,7 +124522,7 @@ asn,handle,description,country-code
 401008,IONLINE-ISP-US,iONLINE,US
 401009,JSMSR-NETWORK,JSMSR Network,US
 401010,BLUEGRASSBB,Bluegrass Broadband LLC,US
-401012,LTIS-BB,Laurens Technologies Internet Services,US
+401012,LAURENS-TECH-BB,Laurens Technologies Internet Services,US
 401013,BNET,BNET,PR
 401014,HQ-HAE-ASN-01,Helena Agri-Enterprise LLC,US
 401015,SCIENCE-DMZ-RESEARCH-NETWORK,Association for Computing Machinery Inc.,US
@@ -124784,7 +124788,7 @@ asn,handle,description,country-code
 401283,CHP,Capital Health Plan Inc.,US
 401284,NTS-BATONROUGE-01,Vexus Fiber,US
 401285,MICHIGANVIRTUAL,MICHIGAN VIRTUAL,US
-401286,POWEREDGE-PROVIDER,PowerEdge Network LLC,US
+401286,PE-PROV,PowerEdge Network LLC,US
 401287,QUARTIER-ROYALMOUNT,QUARTIER ROYALMOUNT LIMITED PARTNERSHIP,CA
 401288,CL-BROADBAND,C&L Broadband Connect LLC,US
 401289,AELIIS-NETWORKS,EGC Integrated Connectivity LLC,US
